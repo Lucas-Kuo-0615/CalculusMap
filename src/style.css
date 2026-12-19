@@ -28,3 +28,35 @@
 .s31-reveal-body p{margin:8px 0}
 .s31-part>.s31-figure{margin:20px 0}
 @media(max-width:560px){.s31-part{padding:19px 16px}.tex-display{font-size:.88em}.s31-example{padding:15px}}
+
+/* Reading-first lesson layout: use nearly the full viewport and improve legibility */
+.page-wrap{width:calc(100% - 100px);max-width:none;margin-inline:auto;padding:58px 0 84px}
+.lesson-wrap{width:calc(100% - 100px);max-width:none}
+.lesson{width:100%;padding:48px 54px}
+.lesson h1{font-size:36px}
+.lesson-desc{font-size:16px;line-height:2}
+.s31{gap:30px}
+.s31-part{padding:34px 38px}
+.s31-part>p{font-size:16px;line-height:2.15;color:#53647e}
+.s31-head h2{font-size:23px}
+.s31-head small{font-size:14px}
+.s31-part h3{font-size:18px}
+.tex-display{font-size:1.22em;margin:20px 0;padding:12px 0}
+.tex-inline{font-size:1.08em}
+.s31-proof{padding:23px 27px;margin:24px 0}
+.s31-proof h4{font-size:16px}
+.s31-proof p{font-size:15px;line-height:2.05}
+.s31-example{padding:24px 26px;margin:22px 0}
+.s31-example-title{font-size:15px}
+.s31-question{font-size:16px;line-height:2}
+.s31-example p,.s31-reveal-body{font-size:15px;line-height:2}
+.s31-reveal>button{font-size:14px;padding:15px 0 4px}
+.s31-figure>small{font-size:13px}
+@media(max-width:700px){
+ .page-wrap,.lesson-wrap{width:calc(100% - 32px);padding:38px 0 60px}
+ .lesson{padding:28px 20px}
+ .s31-part{padding:22px 18px}
+ .s31-part>p{font-size:15px}
+ .tex-display{font-size:1em}
+ .s31-question{font-size:15px}
+}
