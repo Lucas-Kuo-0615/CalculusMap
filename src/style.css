@@ -60,3 +60,10 @@
  .tex-display{font-size:1em}
  .s31-question{font-size:15px}
 }
+
+/* Compact formula groups and robust KaTeX layout */
+.s31-formula-list{gap:2px;padding:9px 18px;margin:12px 0}
+.s31-formula-list .tex-display{margin:2px 0;padding:3px 0;min-height:0}
+.s31 .tex-display{max-width:100%;overflow-x:auto;overflow-y:hidden}
+.s31 .tex-inline{white-space:nowrap;max-width:100%;}
+.s31-figure svg{overflow:visible}
