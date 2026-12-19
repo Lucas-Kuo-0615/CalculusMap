@@ -86,3 +86,6 @@
 
 /* Authored Practice Problems: clear difficulty labels and separately expandable hints, answers and solutions. */
 .s31-practice-problem{background:#fff}.s31-practice-meta{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}.s31-practice-meta>b{font-size:15px;color:#354761}.s31-practice-meta>span{display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;background:#edf2fb;color:#4975d0;font-size:12px;font-weight:700}.s31-practice-problem .s31-reveal{margin-top:8px}.s31-practice-problem .s31-answer{font-weight:600}.s31-practice-problem .s31-question p{margin:5px 0}
+
+/* JSON-driven Practice Problems: one switchable hint panel and no worked-solution section. */
+.s31-hint-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 14px}.s31-hint-tabs button{border:1px solid #d7dfed;border-radius:8px;background:#fff;color:#617895;padding:7px 13px;font:600 13px inherit;cursor:pointer}.s31-hint-tabs button.active{border-color:#4975d0;background:#edf3ff;color:#3566bd}.s31-hint-content{padding:12px 14px;border-radius:10px;background:#f6f8fc;color:#43536b}.s31-hint-content p,.s31-practice-text p{margin:6px 0}.s31-practice-text .tex-display{margin:12px 0}.s31-data-error{color:#b42318}.s31-data-loading{color:#718096}
