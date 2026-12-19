@@ -83,3 +83,6 @@
 
 /* Keep the tangent-normal teaching graph large and readable without distorting its equal-unit geometry. */
 .s31-figure svg{display:block;width:min(100%,900px);height:auto;max-height:none;margin:0 auto;overflow:visible}
+
+/* Authored Practice Problems: clear difficulty labels and separately expandable hints, answers and solutions. */
+.s31-practice-problem{background:#fff}.s31-practice-meta{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}.s31-practice-meta>b{font-size:15px;color:#354761}.s31-practice-meta>span{display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;background:#edf2fb;color:#4975d0;font-size:12px;font-weight:700}.s31-practice-problem .s31-reveal{margin-top:8px}.s31-practice-problem .s31-answer{font-weight:600}.s31-practice-problem .s31-question p{margin:5px 0}
