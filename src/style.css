@@ -80,3 +80,6 @@
 .s31 .s31-figure{padding:12px 16px}
 
 .s31-subsection{margin:30px 0 0;padding:22px 24px;border:1px solid var(--line);border-radius:13px;background:#fff}.s31-subheading{display:flex;align-items:center;gap:12px;margin:0 0 16px}.s31-subheading>span{display:grid;place-items:center;flex:0 0 34px;height:34px;border-radius:9px;background:#4975d0;color:#fff;font-size:12px;font-weight:700}.s31-subheading h3{margin:0;font:600 16px 'Noto Sans TC',sans-serif;color:#354761}.s31-subsection>.s31-review{margin:0}.s31-subsection>.s31-example{margin:12px 0}
+
+/* Keep the tangent-normal teaching graph large and readable without distorting its equal-unit geometry. */
+.s31-figure svg{display:block;width:min(100%,900px);height:auto;max-height:none;margin:0 auto;overflow:visible}
