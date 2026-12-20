@@ -32,7 +32,7 @@ function Section33(){return <div className="s31 s32 s33">
 <section className="s31-part">
 <div className="s31-head"><span className="s31-square">3</span><div><h2>Two Special Trigonometric Limits</h2><small>兩個特殊三角函數極限</small></div></div>
 <h3>第一個特殊極限</h3><M tex="\boxed{\lim_{x\to0}\frac{\sin x}{x}=1}"/>
-<p>先假設 <M display={false} tex="0&lt;x&lt;\frac{\pi}{2}"/>。在半徑為 1 的單位圓中，中心角為 x，依弧度定義弧長 AB=x。圖 6(a) 中，OA=OC=1，中心角 ∠AOC=x。垂線段 AB=sin x，弧 AC 的長度為 x，切線段 CD=tan x。由圖可見 AB<AC<CD，因此</p>
+<p>先假設 <M display={false} tex="0&lt;x&lt;\frac{\pi}{2}"/>。在半徑為 1 的單位圓中，中心角為 x，依弧度定義弧長 AB=x。圖 6(a) 中，OA=OC=1，中心角 ∠AOC=x。垂線段 AB=sin x，弧 AC 的長度為 x，切線段 CD=tan x。由圖可見 AB&lt;AC&lt;CD，因此</p>
 <LimitFigure/><M tex="\sin x&lt;x&lt;\tan x."/>
 <p>因此得到所需的不等式；再除以正數 sin x，整理成夾擠定理所需的形式：</p><M tex="\cos x&lt;\frac{\sin x}{x}&lt;1."/>
 <p>當 x→0⁺，左右兩端皆趨近 1，依夾擠定理（Squeeze Theorem），右極限為 1。又 sin x/x 是偶函數，故左極限相同。</p>
