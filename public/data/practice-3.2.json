@@ -1,0 +1,16 @@
+{
+  "section": "3.2",
+  "title": "Practice Problems",
+  "problems": [
+    {
+      "id": "3.2.01",
+      "difficulty": "easy",
+      "question": "對下列函數進行微分：\n$$f(x)=(x^2+1)e^x$$",
+      "hints": [
+        "將函數視為兩個函數的乘積，令 $u=x^2+1$、$v=e^x$。",
+        "分別求出 $u'$ 與 $v'$，再使用乘積法則。"
+      ],
+      "answer": "$$\\begin{aligned}f'(x)&=2xe^x+(x^2+1)e^x\\\\&=(x^2+2x+1)e^x\\\\&=\\boxed{(x+1)^2e^x}.\\end{aligned}$$"
+    }
+  ]
+}
