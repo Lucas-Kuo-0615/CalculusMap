@@ -20,7 +20,7 @@
                 "使用 Quotient Rule：$\\left(\\frac{u}{v}\\right)'=\\frac{vu'-uv'}{v^2}$。",
                 "注意分母 $1-e^x$ 的導數為 $-e^x$。"
             ],
-            "answer": "$\\frac{dy}{dx}=\\frac{e^x}{(1-e^x)^2}$，其中 $x\ne 0$。"
+            "answer": "$\\frac{dy}{dx}=\\frac{e^x}{(1-e^x)^2}$，其中 $x\\neq 0$。"
         },
         {
             "id": "3.2.03",
@@ -131,7 +131,7 @@
                 "使用倒數法則 (Reciprocal Rule)，並令 $g(x)=x^n$。",
                 "先求出 $g'(x)$，再代入倒數法則並整理指數。"
             ],
-            "answer": "(a) 證明倒數法則 (Reciprocal Rule)：\n\n根據 Quotient Rule：\n\n$\\frac{d}{dx}\\left(\\frac{u(x)}{v(x)}\\right)=\\frac{v(x)u'(x)-u(x)v'(x)}{[v(x)]^2}$。\n\n令 $u(x)=1$，$v(x)=g(x)$，則 $u'(x)=0$，$v'(x)=g'(x)$。\n\n代入Quotient Rule：\n\n$\\frac{d}{dx}\\left(\\frac{1}{g(x)}\\right)=\\frac{g(x)(0)-1\\cdot g'(x)}{[g(x)]^2}$。\n\n因此：\n\n$\\boxed{\\frac{d}{dx}\\left(\\frac{1}{g(x)}\\right)=-\\frac{g'(x)}{[g(x)]^2}}$。\n\n倒數法則得證，其中 $g(x)\ne 0$。\n\n(b) 證明負整數指數的冪次法則：\n\n令 $n$ 為正整數，將 $x^{-n}$ 改寫為 $\\frac{1}{x^n}$。\n\n令 $g(x)=x^n$，則根據冪次法則 (Power Rule)，$g'(x)=nx^{n-1}$。\n\n根據倒數法則：\n\n$\\frac{d}{dx}(x^{-n})=-\\frac{nx^{n-1}}{(x^n)^2}$\n\n$=-\\frac{nx^{n-1}}{x^{2n}}$\n\n$=-nx^{n-1-2n}$\n\n因此：\n\n$\\boxed{\\frac{d}{dx}(x^{-n})=-nx^{-n-1}}$。\n\n故冪次法則 (Power Rule) 對所有負整數指數皆成立，其中 $x\ne 0$。證畢。"
+            "answer": "(a) 證明倒數法則 (Reciprocal Rule)：\n\n根據 Quotient Rule：\n\n$\\frac{d}{dx}\\left(\\frac{u(x)}{v(x)}\\right)=\\frac{v(x)u'(x)-u(x)v'(x)}{[v(x)]^2}$。\n\n令 $u(x)=1$，$v(x)=g(x)$，則 $u'(x)=0$，$v'(x)=g'(x)$。\n\n代入Quotient Rule：\n\n$\\frac{d}{dx}\\left(\\frac{1}{g(x)}\\right)=\\frac{g(x)(0)-1\\cdot g'(x)}{[g(x)]^2}$。\n\n因此：\n\n$\\boxed{\\frac{d}{dx}\\left(\\frac{1}{g(x)}\\right)=-\\frac{g'(x)}{[g(x)]^2}}$。\n\n倒數法則得證，其中 $g(x)\\neq 0$。\n\n(b) 證明負整數指數的冪次法則：\n\n令 $n$ 為正整數，將 $x^{-n}$ 改寫為 $\\frac{1}{x^n}$。\n\n令 $g(x)=x^n$，則根據冪次法則 (Power Rule)，$g'(x)=nx^{n-1}$。\n\n根據倒數法則：\n\n$\\frac{d}{dx}(x^{-n})=-\\frac{nx^{n-1}}{(x^n)^2}$\n\n$=-\\frac{nx^{n-1}}{x^{2n}}$\n\n$=-nx^{n-1-2n}$\n\n因此：\n\n$\\boxed{\\frac{d}{dx}(x^{-n})=-nx^{-n-1}}$。\n\n故冪次法則 (Power Rule) 對所有負整數指數皆成立，其中 $x\\neq 0$。證畢。"
         }
     ]
 }
