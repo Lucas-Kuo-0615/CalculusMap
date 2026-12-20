@@ -171,21 +171,59 @@ Section 3.1 的 Subheading 編號如下：
 
 **所有數學公式都必須使用 LaTeX 顯示。** 不要在一般段落中以純文字拼寫複雜公式，也不要使用 Unicode 上下標取代正式數學排版。
 
-### React / KaTeX implementation
+### 5.1 React / KaTeX 語法
 
-目前 `src/main.jsx` 提供 `M` 元件，使用 KaTeX 將 LaTeX 字串渲染成公式：
+網站使用共用的 `M` 元件（位於 `src/components/LessonComponents.jsx`）呼叫 KaTeX。元件的 `tex` prop 只接收**純 LaTeX 內容**，不可包含外層的美元符號。
 
 ```jsx
+// 獨立置中的公式（display mode，預設值）
 <M tex="f'(x)=3x^2" />
-<M display={false} tex="x^2" />
+
+// 段落中的行內公式（inline mode）
+<p>因此 <M display={false} tex="f'(x)=3x^2" />。</p>
 ```
 
-- 預設 `display=true`，用於獨立置中的公式。
-- `display={false}` 用於段落中的行內公式。
-- 新增公式時優先使用 `M`，不要自行建立另一套數學渲染方式。
-- LaTeX 命令需使用正確反斜線與大括號，並檢查 KaTeX 是否能正常解析。
+- `display` 預設為 `true`：公式獨立成行並置中。
+- `display={false}`：公式嵌在文字行內，不另起一行。
+- JSX 的 `tex="..."` 屬性直接寫 LaTeX，反斜線只寫一個，例如 `tex="\frac{1}{2}"`；不要把 JSX 屬性誤當 JSON 而多跳脫一次。
+- 公式內的 LaTeX 大括號必須留在 `tex` 字串中，例如 `tex="x^{n-1}"`。不要直接把帶有 `{...}` 的數學式寫在 JSX 純文字中，否則 JSX 可能將大括號解讀成 JavaScript expression。
+- 新增或修改公式應沿用 `M`，不要另外建立不一致的 KaTeX 呼叫方式。
 
-### Critical JSX rule: never leave raw LaTeX braces in JSX text
+### 5.2 Practice JSON 的數學標記
+
+練習題資料（`public/data/practice-3.1.json`、`public/data/practice-3.2.json`）由共用的 `PracticeText31` 元件解析。JSON 字串使用美元符號標記數學範圍：
+
+| JSON 寫法 | 預期顯示 |
+|---|---|
+| `文字 $f(x)=x^2$ 文字` | 行內公式，與前後文字同一行 |
+| `$$f'(x)=2x$$`（整行） | 獨立置中公式 |
+| `$f'(x)=2x$`（整行） | 獨立置中公式 |
+
+**重要：** 目前渲染器會先辨識「整行以雙美元符號包住」的獨立公式，再辨識「整行以單美元符號包住」的獨立公式，最後才解析段落中的單美元符號行內公式。因此，若希望公式嵌在句子中，必須讓 `$...$` 前後保留一般文字；若整行只有 `$...$`，它會以獨立公式呈現。
+
+**JSON 範例：**
+
+```json
+{
+  "question": "求函數 $f(x)=x^2$ 的導數。",
+  "hints": [
+    "使用冪次法則：$\\frac{d}{dx}x^n=nx^{n-1}$。"
+  ],
+  "answer": "$$f'(x)=2x$$"
+}
+```
+
+### 5.3 JSON 跳脫規則
+
+JSON 字串與 JSX 屬性的跳脫規則不同，編輯題庫時務必遵守：
+
+- JSON 中每個 LaTeX 反斜線都要寫成兩個反斜線。例如 LaTeX 的 `\frac` 在 JSON 原始檔中寫成 `\\frac`；`\neq` 寫成 `\\neq`；`\sqrt` 寫成 `\\sqrt`。
+- JSON 字串中的換行使用 `\n`。例如題目文字後換行，再放置獨立公式。
+- 不可讓 LaTeX 命令的反斜線被 JSON 當成跳脫序列。例如 `\neq` 若只寫一個反斜線，可能被錯誤解析成換行控制字元加上 `eq`。
+- 不要在 JSON 公式內容中再包一層美元符號；外層數學標記只負責告訴 `PracticeText31` 哪些內容要交給 KaTeX。
+- 不要使用未成對的 `$`，也不要混合巢狀的美元符號標記。
+
+### 5.4 Critical JSX rule: never leave raw LaTeX braces in JSX text
 
 React JSX 會把文字中的大括號 `{...}` 解讀為 JavaScript expression。若直接在 JSX 文字中輸入類似 `x^{n-1}`，React 可能會把 `{n-1}` 當成程式碼，導致執行期錯誤，例如 `ReferenceError: n is not defined`。
 
@@ -201,20 +239,21 @@ React JSX 會把文字中的大括號 `{...}` 解讀為 JavaScript expression。
 <p>冪次法則得到 <M display={false} tex="x^{n-1}" />。</p>
 ```
 
-任何包含數學上下標、集合、分段函數或 LaTeX 大括號的內容，都應放進 `M` 元件或其他明確處理數學的元件中。不要因為公式很短就直接把大括號寫在 JSX 純文字裡。
+任何包含數學上下標、集合、分段函數或 LaTeX 大括號的內容，都應放進 `M` 元件或其他明確處理數學的元件中。
 
-### Formula review checklist
+### 5.5 Formula review checklist
 
-- [ ] 所有數學式都使用 LaTeX。
-- [ ] KaTeX 沒有 parse error。
-- [ ] JSX 純文字中沒有未處理的數學大括號。
-- [ ] 指數、分數、括號、絕對值與導數記號正確。
-- [ ] 公式中的變數與正文一致。
-- [ ] 定義域、限制條件與單位沒有遺漏。
-- [ ] 行內公式與獨立公式使用適當的顯示模式。
-- [ ] 手機寬度下公式仍可閱讀。
+- [ ] JSX 公式使用共用的 `M` 元件，且 `tex` 只包含純 LaTeX。
+- [ ] JSON 公式使用 `$` 標記，行內與獨立公式依預期選擇格式。
+- [ ] JSON 中的 LaTeX 反斜線皆正確寫成雙反斜線。
+- [ ] JSON 換行使用 `\n`，不會破壞 LaTeX 指令。
+- [ ] 所有數學標記成對，沒有多餘或巢狀的美元符號。
+- [ ] KaTeX 沒有 parse error，瀏覽器 console 沒有未處理錯誤。
+- [ ] 指數、分數、括號、絕對值、導數記號與不等號正確。
+- [ ] 公式中的變數、定義域、限制條件與單位沒有遺漏。
+- [ ] 行內公式與獨立公式的顯示模式符合預期。
+- [ ] 手機寬度下公式仍可閱讀，沒有被容器截斷。
 
----
 
 ## 6. Mathematical Graph Standards｜數學圖形規範
 
