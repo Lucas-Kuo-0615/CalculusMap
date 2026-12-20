@@ -89,3 +89,7 @@
 
 /* JSON-driven Practice Problems: one switchable hint panel and no worked-solution section. */
 .s31-hint-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 14px}.s31-hint-tabs button{border:1px solid #d7dfed;border-radius:8px;background:#fff;color:#617895;padding:7px 13px;font:600 13px inherit;cursor:pointer}.s31-hint-tabs button.active{border-color:#4975d0;background:#edf3ff;color:#3566bd}.s31-hint-content{padding:12px 14px;border-radius:10px;background:#f6f8fc;color:#43536b}.s31-hint-content p,.s31-practice-text p{margin:6px 0}.s31-practice-text .tex-display{margin:12px 0}.s31-data-error{color:#b42318}.s31-data-loading{color:#718096}
+
+/* Section 3.2: preserve the Section 3.1 visual system. */
+.s32 .s31-head h2{letter-spacing:0}.s32 .s31-part>p{line-height:2.1}.s32 .s31-part>ul{font-size:15px;line-height:2.05;color:#53647e;padding-left:1.35em}.s32-figure{margin:22px 0;padding:16px 18px;border:1px solid var(--line);border-radius:13px;background:#fbfcff}.s32-figure svg{display:block;width:min(100%,760px);height:auto;margin:0 auto}.s32-figure small{display:block;margin-top:9px;text-align:center;font-size:13px;line-height:1.8;color:#8290a6}.s32 .s31-example{margin:22px 0}.s32 .s31-callout{margin:22px 0}.s32 .s31-callout .tex-display{margin:5px 0}.s32 .s31-proof{margin:24px 0}
+@media(max-width:700px){.s32-figure{padding:10px 8px}.s32-figure small{font-size:11px}.s32 .s31-part>ul{font-size:14px}}
