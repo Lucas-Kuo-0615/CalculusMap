@@ -81,7 +81,7 @@
                 "第三步：對歸納假設兩邊進行微分，使用 Product Rule。\n整理結果，證明公式在 $n=k+1$ 時也成立。",
                 "根據數學歸納法 (Mathematical Induction)，完成證明。"
             ],
-            "answer": "我們使用數學歸納法 (Mathematical Induction) 證明 $g^{(n)}(x)=(-1)^ne^{-x}(x-n)$。\n\n**Step 1：基礎情況 (Base Case)**\n\n當 $n=0$ 時，右邊為 $(-1)^0e^{-x}(x-0)=xe^{-x}=g(x)$。因此，公式在 $n=0$ 時成立。\n\n**Step 2：歸納假設 (Inductive Hypothesis)**\n\n假設當 $n=k$ 時，公式成立，即 $g^{(k)}(x)=(-1)^ke^{-x}(x-k)$。\n\n**Step 3：歸納步驟 (Inductive Step)**\n\n接下來證明當 $n=k+1$ 時，公式也成立。對歸納假設兩邊微分：\n\n$g^{(k+1)}(x)=\\frac{d}{dx}\\left[(-1)^ke^{-x}(x-k)\\right]$。\n\n使用 Product Rule：\n\n$=(-1)^k[-e^{-x}(x-k)+e^{-x}]$\n\n$=(-1)^ke^{-x}[-x+k+1]$\n\n$=(-1)^{k+1}e^{-x}[x-(k+1)]$。\n\n因此，公式在 $n=k+1$ 時成立。\n\n**Step 4：結論**\n\n由於公式在 $n=0$ 時成立，且若公式在 $n=k$ 時成立，則必定在 $n=k+1$ 時成立，因此根據數學歸納法，對所有非負整數 $n$，皆有 $g^{(n)}(x)=(-1)^ne^{-x}(x-n)$。\n\n證畢。"
+            "answer": "我們使用數學歸納法 (Mathematical Induction) 證明 $g^{(n)}(x)=(-1)^ne^{-x}(x-n)$。\n\n**Step 1：基礎情況 (Base Case)**\n\n當 $n=0$ 時，右邊為 $(-1)^0e^{-x}(x-0)=xe^{-x}=g(x)$。因此，公式在 $n=0$ 時成立。\n\n**Step 2：歸納假設 (Inductive Hypothesis)**\n\n假設當 $n=k$ 時，公式成立，即 $g^{(k)}(x)=(-1)^ke^{-x}(x-k)$。\n\n**Step 3：歸納步驟 (Inductive Step)**\n\n接下來證明當 $n=k+1$ 時，公式也成立。對歸納假設兩邊微分：\n\n$g^{(k+1)}(x)=\\frac{d}{dx}\\left[(-1)^ke^{-x}(x-k)\\right]$。\n\n使用 Product Rule：\n\n$\\begin{aligned}g^{(k+1)}(x)&=(-1)^k\\left[-e^{-x}(x-k)+e^{-x}\\right]\\\\&=(-1)^ke^{-x}\\left[-x+k+1\\right]\\\\&=(-1)^{k+1}e^{-x}\\left[x-(k+1)\\right].\\end{aligned}$\n\n因此，公式在 $n=k+1$ 時成立。\n\n**Step 4：結論**\n\n由於公式在 $n=0$ 時成立，且若公式在 $n=k$ 時成立，則必定在 $n=k+1$ 時成立，因此根據數學歸納法，對所有非負整數 $n$，皆有 $g^{(n)}(x)=(-1)^ne^{-x}(x-n)$。\n\n證畢。"
         },
         {
             "id": "3.2.08",
@@ -106,7 +106,7 @@
                 "因為切線必須通過 $(1,2)$，將此點代入切線方程式。",
                 "解出關於 $a$ 的二次方程式，並確認有幾個有效的實數解。"
             ],
-            "answer": "共有 $2$ 條切線，方程式分別為：\n\n$y-2=\\frac{2+\\sqrt{3}}{2}(x-1)$\n\n$y-2=\\frac{2-\\sqrt{3}}{2}(x-1)$。"
+            "answer": "共有 $2$ 條切線，方程式分別為：\n\n$\\begin{gathered}y-2=\\frac{2+\\sqrt{3}}{2}(x-1)\\\\[1.2em]y-2=\\frac{2-\\sqrt{3}}{2}(x-1).\\end{gathered}$"
         },
         {
             "id": "3.2.10",
