@@ -264,17 +264,36 @@ React JSX 會把文字中的大括號 `{...}` 解讀為 JavaScript expression。
 .
 ├── public/
 │   └── data/
-│       └── practice-3.1.json   # Section 3.1 practice problem data
+│       ├── practice-3.1.json
+│       └── practice-3.2.json
 ├── src/
-│   ├── main.jsx                # App, navigation, lesson content and components
-│   └── style.css               # Global styles and design system
+│   ├── components/
+│   │   └── LessonComponents.jsx  # Shared math, proof, example and practice components
+│   ├── lessons/
+│   │   └── lesson03/
+│   │       └── sections/
+│   │           ├── Section31.jsx
+│   │           └── Section32.jsx
+│   ├── main.jsx                  # App shell, navigation and section selection
+│   └── style.css                 # Global styles and design system
 ├── .github/
 │   └── workflows/
-│       └── deploy.yml          # GitHub Pages build and deployment
+│       └── deploy.yml
 ├── index.html
 ├── package.json
 └── vite.config.js
 ```
+
+### Module organization rules
+
+- `main.jsx` is the application entry and navigation layer. Do not add full lesson content or section-specific teaching components here.
+- Each textbook section belongs in `src/lessons/lessonXX/sections/`, named `SectionXY.jsx` (for example, `Section31.jsx`).
+- Components reused across multiple lessons or sections belong in `src/components/`. Keep their APIs stable and avoid duplicated implementations.
+- Components used only by one lesson should live inside that lesson's folder; components used only by one section can remain in its section file until reuse is justified.
+- Keep practice problem data in separate files under `public/data/`, using the naming pattern `practice-X.Y.json`.
+- Keep the existing visual system centralized. Do not create section-specific visual styles unless a section genuinely needs them.
+- Split files by responsibility, not by individual paragraph, formula, or tiny UI element. Avoid both a monolithic file and excessive fragmentation.
+- When adding a new section, follow this structure and preserve existing section behavior. Do not rewrite completed lesson content as part of unrelated feature work.
 
 ### Local development
 
