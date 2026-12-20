@@ -93,3 +93,13 @@
 /* Section 3.2: preserve the Section 3.1 visual system. */
 .s32 .s31-head h2{letter-spacing:0}.s32 .s31-part>p{line-height:2.1}.s32 .s31-part>ul{font-size:15px;line-height:2.05;color:#53647e;padding-left:1.35em}.s32-figure{margin:22px 0;padding:16px 18px;border:1px solid var(--line);border-radius:13px;background:#fbfcff}.s32-figure svg{display:block;width:min(100%,760px);height:auto;margin:0 auto}.s32-figure small{display:block;margin-top:9px;text-align:center;font-size:13px;line-height:1.8;color:#8290a6}.s32 .s31-example{margin:22px 0}.s32 .s31-callout{margin:22px 0}.s32 .s31-callout .tex-display{margin:5px 0}.s32 .s31-proof{margin:24px 0}
 @media(max-width:700px){.s32-figure{padding:10px 8px}.s32-figure small{font-size:11px}.s32 .s31-part>ul{font-size:14px}}
+
+/* Section 3.3: give displayed equations more breathing room inside proof panels. */
+.s33 .s31-proof{margin:30px 0;padding:30px 30px}
+.s33 .s31-proof .tex-display{margin:22px 0;padding:14px 0}
+.s33 .s31-proof p{margin:16px 0;line-height:2.15}
+.s33 .s31-example .tex-display{margin:18px 0;padding:12px 0}
+.s33-limit-figure{padding:18px 22px}
+.s33-limit-figure svg{width:min(100%,760px);max-height:none}
+.s33-example-figure{margin:18px 0;padding:12px 18px}
+.s33-example-figure svg{width:min(100%,680px);max-height:none}
