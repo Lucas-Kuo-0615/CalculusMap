@@ -33,7 +33,7 @@ function Section33(){return <div className="s31 s32 s33">
 <div className="s31-head"><span className="s31-square">3</span><div><h2>Two Special Trigonometric Limits</h2><small>兩個特殊三角函數極限</small></div></div>
 <h3>第一個特殊極限</h3><M tex="\boxed{\lim_{x\to0}\frac{\sin x}{x}=1}"/>
 <p>在半徑為 <M display={false} tex="1"/> 的單位圓中，中心角為 <M display={false} tex="x"/>，依弧度定義弧長 <M display={false} tex="\overset{\frown}{AC}=x"/>。下圖中，<M display={false} tex="OA=OC=1"/>，中心角 <M display={false} tex="\angle AOC=x"/>。垂線段 <M display={false} tex="AB=\sin x"/>，弧 <M display={false} tex="AC"/> 的長度為 <M display={false} tex="x"/>，切線段 <M display={false} tex="CD=\tan x"/>。</p>
-<LimitFigure/><p>由圖可見 <M display={false} tex="AB&lt;AC&lt;CD"/>，因此 <M display={false} tex="\\sin x&lt;x&lt;\\tan x"/>。</p>
+<LimitFigure/><p>由圖可見 <M display={false} tex="AB&lt;AC&lt;CD"/>，因此 <M display={false} tex="\sin x&lt;x&lt;\tan x"/>。</p>
 <p>因此得到所需的不等式；再除以正數 sin x，整理成夾擠定理所需的形式：</p><M tex="\cos x&lt;\frac{\sin x}{x}&lt;1."/>
 <p>當 x→0⁺，左右兩端皆趨近 1，依夾擠定理（Squeeze Theorem），右極限為 1。又 sin x/x 是偶函數，故左極限相同。</p>
 <Proof31 title="夾擠定理"><M tex="\lim_{x\to0^+}\cos x=1=\lim_{x\to0^+}1\quad\Longrightarrow\quad\lim_{x\to0^+}\frac{\sin x}{x}=1."/><p>因為 <M display={false} tex="\frac{\sin(-x)}{-x}=\frac{\sin x}{x}"/>，函數為偶函數，左右極限相等。</p></Proof31>
