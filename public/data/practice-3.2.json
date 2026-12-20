@@ -20,7 +20,7 @@
                 "使用 Quotient Rule：$\\left(\\frac{u}{v}\\right)'=\\frac{vu'-uv'}{v^2}$。",
                 "注意分母 $1-e^x$ 的導數為 $-e^x$。"
             ],
-            "answer": "$\\frac{dy}{dx}=\\frac{e^x}{(1-e^x)^2}$，其中 $x\\ne 0$。"
+            "answer": "$\\frac{dy}{dx}=\\frac{e^x}{(1-e^x)^2}$，其中 $x\ne 0$。"
         },
         {
             "id": "3.2.03",
@@ -78,21 +78,21 @@
             "hints": [
                 "第一步：驗證基礎情況 (Base Case)，令 $n=0$，確認公式是否成立。",
                 "第二步：提出歸納假設 (Inductive Hypothesis)，假設公式在 $n=k$ 時成立。",
-                "第三步：對歸納假設兩邊進行微分，使用 Product Rule。\\n整理結果，證明公式在 $n=k+1$ 時也成立。",
+                "第三步：對歸納假設兩邊進行微分，使用 Product Rule。\n整理結果，證明公式在 $n=k+1$ 時也成立。",
                 "根據數學歸納法 (Mathematical Induction)，完成證明。"
             ],
-            "answer": "我們使用數學歸納法 (Mathematical Induction) 證明 $g^{(n)}(x)=(-1)^ne^{-x}(x-n)$。\\n\\n**Step 1：基礎情況 (Base Case)**\\n\\n當 $n=0$ 時，右邊為 $(-1)^0e^{-x}(x-0)=xe^{-x}=g(x)$。因此，公式在 $n=0$ 時成立。\\n\\n**Step 2：歸納假設 (Inductive Hypothesis)**\\n\\n假設當 $n=k$ 時，公式成立，即 $g^{(k)}(x)=(-1)^ke^{-x}(x-k)$。\\n\\n**Step 3：歸納步驟 (Inductive Step)**\\n\\n接下來證明當 $n=k+1$ 時，公式也成立。對歸納假設兩邊微分：\\n\\n$g^{(k+1)}(x)=\\frac{d}{dx}\\left[(-1)^ke^{-x}(x-k)\\right]$。\\n\\n使用 Product Rule：\\n\\n$=(-1)^k[-e^{-x}(x-k)+e^{-x}]$\\n\\n$=(-1)^ke^{-x}[-x+k+1]$\\n\\n$=(-1)^{k+1}e^{-x}[x-(k+1)]$。\\n\\n因此，公式在 $n=k+1$ 時成立。\\n\\n**Step 4：結論**\\n\\n由於公式在 $n=0$ 時成立，且若公式在 $n=k$ 時成立，則必定在 $n=k+1$ 時成立，因此根據數學歸納法，對所有非負整數 $n$，皆有 $g^{(n)}(x)=(-1)^ne^{-x}(x-n)$。\\n\\n證畢。"
+            "answer": "我們使用數學歸納法 (Mathematical Induction) 證明 $g^{(n)}(x)=(-1)^ne^{-x}(x-n)$。\n\n**Step 1：基礎情況 (Base Case)**\n\n當 $n=0$ 時，右邊為 $(-1)^0e^{-x}(x-0)=xe^{-x}=g(x)$。因此，公式在 $n=0$ 時成立。\n\n**Step 2：歸納假設 (Inductive Hypothesis)**\n\n假設當 $n=k$ 時，公式成立，即 $g^{(k)}(x)=(-1)^ke^{-x}(x-k)$。\n\n**Step 3：歸納步驟 (Inductive Step)**\n\n接下來證明當 $n=k+1$ 時，公式也成立。對歸納假設兩邊微分：\n\n$g^{(k+1)}(x)=\\frac{d}{dx}\\left[(-1)^ke^{-x}(x-k)\\right]$。\n\n使用 Product Rule：\n\n$=(-1)^k[-e^{-x}(x-k)+e^{-x}]$\n\n$=(-1)^ke^{-x}[-x+k+1]$\n\n$=(-1)^{k+1}e^{-x}[x-(k+1)]$。\n\n因此，公式在 $n=k+1$ 時成立。\n\n**Step 4：結論**\n\n由於公式在 $n=0$ 時成立，且若公式在 $n=k$ 時成立，則必定在 $n=k+1$ 時成立，因此根據數學歸納法，對所有非負整數 $n$，皆有 $g^{(n)}(x)=(-1)^ne^{-x}(x-n)$。\n\n證畢。"
         },
         {
             "id": "3.2.08",
             "type": "application",
             "difficulty": "medium",
-            "question": "已知 $h(2)=4$ 且 $h'(2)=-3$，求下列導數在 $x=2$ 時的值：$\\left.\\frac{d}{dx}\\left(\\frac{h(x)}{x}\\right)\\right|_{x=2}$。",
+            "question": "已知 $h(2)=4$ 且 $h'(2)=-3$，求下列導數在 $x=2$ 時的值：$\\left[\\frac{d}{dx}\\left(\\frac{h(x)}{x}\\right)\\right]_{x=2}$。",
             "hints": [
                 "使用 Quotient Rule：$\\left(\\frac{u}{v}\\right)'=\\frac{vu'-uv'}{v^2}$。",
                 "代入 $h(2)=4$、$h'(2)=-3$ 及 $x=2$。"
             ],
-            "answer": "$\\left.\\frac{d}{dx}\\left(\\frac{h(x)}{x}\\right)\\right|_{x=2}=-\\frac{5}{2}$"
+            "answer": "$\\left[\\frac{d}{dx}\\left(\\frac{h(x)}{x}\\right)\\right]_{x=2}=-\\frac{5}{2}$"
         },
         {
             "id": "3.2.09",
@@ -106,13 +106,13 @@
                 "因為切線必須通過 $(1,2)$，將此點代入切線方程式。",
                 "解出關於 $a$ 的二次方程式，並確認有幾個有效的實數解。"
             ],
-            "answer": "共有 $2$ 條切線，方程式分別為：\\n\\n$y-2=\\frac{2+\\sqrt{3}}{2}(x-1)$\\n\\n$y-2=\\frac{2-\\sqrt{3}}{2}(x-1)$。"
+            "answer": "共有 $2$ 條切線，方程式分別為：\n\n$y-2=\\frac{2+\\sqrt{3}}{2}(x-1)$\n\n$y-2=\\frac{2-\\sqrt{3}}{2}(x-1)$。"
         },
         {
             "id": "3.2.10",
             "type": "application",
             "difficulty": "medium",
-            "question": "魚群的生物量 (Biomass) $B(t)$ 是指在時間 $t$ 時，整個魚群所有個體的總重量。它等於魚群數量 $N(t)$ 與每隻魚的平均重量 $M(t)$ 的乘積。\\n\\n以孔雀魚 (Guppies) 為例，假設在 $t=4$ 週時，魚群數量為 820 隻，且每週增加 50 隻；每隻魚的平均重量為 1.2 克，且每週增加 0.14 克。\\n\\n求 $t=4$ 週時，魚群生物量的增加速率 (Rate of Change of Biomass)。",
+            "question": "魚群的生物量 (Biomass) $B(t)$ 是指在時間 $t$ 時，整個魚群所有個體的總重量。它等於魚群數量 $N(t)$ 與每隻魚的平均重量 $M(t)$ 的乘積。\n\n以孔雀魚 (Guppies) 為例，假設在 $t=4$ 週時，魚群數量為 820 隻，且每週增加 50 隻；每隻魚的平均重量為 1.2 克，且每週增加 0.14 克。\n\n求 $t=4$ 週時，魚群生物量的增加速率 (Rate of Change of Biomass)。",
             "hints": [
                 "先建立生物量函數 (Biomass Function)：$B(t)=N(t)M(t)$。",
                 "由於生物量是魚群數量與平均重量的乘積，因此使用 Product Rule。",
@@ -124,14 +124,14 @@
             "id": "3.2.11",
             "type": "proof",
             "difficulty": "hard",
-            "question": "已知 $g$ 為可微分函數 (Differentiable Function)，倒數法則 (Reciprocal Rule) 指出：$\\frac{d}{dx}\\left(\\frac{1}{g(x)}\\right)=-\\frac{g'(x)}{[g(x)]^2}$。\\n\\n(a) 證明倒數法則 (Reciprocal Rule)。\\n(b) 使用倒數法則，驗證 Power Rule 對所有負整數指數皆成立，即當 $n$ 為正整數時：$\\frac{d}{dx}x^{-n}=-nx^{-n-1}$。",
+            "question": "已知 $g$ 為可微分函數 (Differentiable Function)，倒數法則 (Reciprocal Rule) 指出：$\\frac{d}{dx}\\left(\\frac{1}{g(x)}\\right)=-\\frac{g'(x)}{[g(x)]^2}$。\n\n(a) 證明倒數法則 (Reciprocal Rule)。\n(b) 使用倒數法則，驗證 Power Rule 對所有負整數指數皆成立，即當 $n$ 為正整數時：$\\frac{d}{dx}x^{-n}=-nx^{-n-1}$。",
             "hints": [
                 "(a) 使用 Quotient Rule 進行微分。",
                 "(b) 將 $x^{-n}$ 改寫成 $\\frac{1}{x^n}$。",
                 "使用倒數法則 (Reciprocal Rule)，並令 $g(x)=x^n$。",
                 "先求出 $g'(x)$，再代入倒數法則並整理指數。"
             ],
-            "answer": "(a) 證明倒數法則 (Reciprocal Rule)：\\n\\n根據 Quotient Rule：\\n\\n$\\frac{d}{dx}\\left(\\frac{u(x)}{v(x)}\\right)=\\frac{v(x)u'(x)-u(x)v'(x)}{[v(x)]^2}$。\\n\\n令 $u(x)=1$，$v(x)=g(x)$，則 $u'(x)=0$，$v'(x)=g'(x)$。\\n\\n代入Quotient Rule：\\n\\n$\\frac{d}{dx}\\left(\\frac{1}{g(x)}\\right)=\\frac{g(x)(0)-1\\cdot g'(x)}{[g(x)]^2}$。\\n\\n因此：\\n\\n$\\boxed{\\frac{d}{dx}\\left(\\frac{1}{g(x)}\\right)=-\\frac{g'(x)}{[g(x)]^2}}$。\\n\\n倒數法則得證，其中 $g(x)\\ne 0$。\\n\\n(b) 證明負整數指數的冪次法則：\\n\\n令 $n$ 為正整數，將 $x^{-n}$ 改寫為 $\\frac{1}{x^n}$。\\n\\n令 $g(x)=x^n$，則根據冪次法則 (Power Rule)，$g'(x)=nx^{n-1}$。\\n\\n根據倒數法則：\\n\\n$\\frac{d}{dx}(x^{-n})=-\\frac{nx^{n-1}}{(x^n)^2}$\\n\\n$=-\\frac{nx^{n-1}}{x^{2n}}$\\n\\n$=-nx^{n-1-2n}$\\n\\n因此：\\n\\n$\\boxed{\\frac{d}{dx}(x^{-n})=-nx^{-n-1}}$。\\n\\n故冪次法則 (Power Rule) 對所有負整數指數皆成立，其中 $x\\ne 0$。證畢。"
+            "answer": "(a) 證明倒數法則 (Reciprocal Rule)：\n\n根據 Quotient Rule：\n\n$\\frac{d}{dx}\\left(\\frac{u(x)}{v(x)}\\right)=\\frac{v(x)u'(x)-u(x)v'(x)}{[v(x)]^2}$。\n\n令 $u(x)=1$，$v(x)=g(x)$，則 $u'(x)=0$，$v'(x)=g'(x)$。\n\n代入Quotient Rule：\n\n$\\frac{d}{dx}\\left(\\frac{1}{g(x)}\\right)=\\frac{g(x)(0)-1\\cdot g'(x)}{[g(x)]^2}$。\n\n因此：\n\n$\\boxed{\\frac{d}{dx}\\left(\\frac{1}{g(x)}\\right)=-\\frac{g'(x)}{[g(x)]^2}}$。\n\n倒數法則得證，其中 $g(x)\ne 0$。\n\n(b) 證明負整數指數的冪次法則：\n\n令 $n$ 為正整數，將 $x^{-n}$ 改寫為 $\\frac{1}{x^n}$。\n\n令 $g(x)=x^n$，則根據冪次法則 (Power Rule)，$g'(x)=nx^{n-1}$。\n\n根據倒數法則：\n\n$\\frac{d}{dx}(x^{-n})=-\\frac{nx^{n-1}}{(x^n)^2}$\n\n$=-\\frac{nx^{n-1}}{x^{2n}}$\n\n$=-nx^{n-1-2n}$\n\n因此：\n\n$\\boxed{\\frac{d}{dx}(x^{-n})=-nx^{-n-1}}$。\n\n故冪次法則 (Power Rule) 對所有負整數指數皆成立，其中 $x\ne 0$。證畢。"
         }
     ]
 }
