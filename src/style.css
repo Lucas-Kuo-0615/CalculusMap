@@ -103,3 +103,5 @@
 .s33-limit-figure svg{width:min(100%,760px);max-height:none}
 .s33-example-figure{margin:18px 0;padding:12px 18px}
 .s33-example-figure svg{width:min(100%,680px);max-height:none}
+
+.s31-practice-image img{display:block;width:min(100%,520px);height:auto;max-height:none;object-fit:contain;margin:0 auto;border-radius:8px}
