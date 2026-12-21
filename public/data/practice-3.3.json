@@ -1,0 +1,109 @@
+{
+    "section": "3.3",
+    "problems": [
+        {
+            "id": "3.3.01",
+            "type": "derivative",
+            "difficulty": "easy",
+            "question": "求函數 $f(\\theta)=\\sin(2\\theta)$ 的導數。",
+            "hints": [
+                "使用二倍角公式將 $\\sin(2\\theta)$ 展開",
+                "展開後使用乘積法則 (Product Rule) 進行微分。"
+            ],
+            "answer": "$$f'(\\theta)=2\\cos(2\\theta)$$"
+        },
+        {
+            "id": "3.3.02",
+            "type": "derivative",
+            "difficulty": "easy",
+            "question": "求函數 $h(x)=\\tan(x)\\cos(x)$ 的導數。請先化簡 (Simplification)，再進行微分。",
+            "hints": [
+                "利用三角函數的基本恆等式 (Trigonometric Identity)，將 $\\tan(x)$ 化簡。"
+            ],
+            "answer": "$$h'(x)=\\cos(x)$$"
+        },
+        {
+            "id": "3.3.03",
+            "type": "derivative",
+            "difficulty": "medium",
+            "question": "求函數 $g(x)=e^x\\sin(x)+\\cos(x)$ 的導數。",
+            "hints": [],
+            "answer": "$$g'(x)=e^x(\\sin(x)+\\cos(x))-\\sin(x)$$"
+        },
+        {
+            "id": "3.3.04",
+            "type": "tangent-line",
+            "difficulty": "easy",
+            "question": "求曲線 $y=\\sin(x)+\\cos(x)$ 在點 $(0,1)$ 處的切線方程式 (Equation of the Tangent Line)。",
+            "hints": [
+                "先求函數的導數，再代入 $x=0$，求出切線斜率 (Slope)。",
+                "使用點斜式 (Point-Slope Form) 建立切線方程式。"
+            ],
+            "answer": "$$y=x+1$$"
+        },
+        {
+            "id": "3.3.05",
+            "type": "higher-order-derivative",
+            "difficulty": "medium",
+            "question": "已知 $f(t)=\\sec(t)$，求二階導數 (Second Derivative) 在 $t=\\frac{\\pi}{4}$ 時的值，即 $f''\\left(\\frac{\\pi}{4}\\right)$。",
+            "hints": [],
+            "answer": "$$f''\\left(\\frac{\\pi}{4}\\right)=3\\sqrt{2}$$"
+        },
+        {
+            "id": "3.3.06",
+            "type": "application",
+            "difficulty": "medium",
+            "question": "求函數 $f(x)=e^x\\cos(x)$ 所有水平切線 (Horizontal Tangents) 的位置。",
+            "hints": [
+                "水平切線的斜率為 $0$，因此需要解方程式 $f'(x)=0$。",
+                "先使用乘積法則 (Product Rule) 求出導數，再利用三角函數解出所有符合條件的 $x$ 值。"
+            ],
+            "answer": "$$x=\\frac{\\pi}{4}+n\\pi,\\quad n\\in\\mathbb{Z}$$"
+        },
+        {
+            "id": "3.3.07",
+            "type": "application",
+            "difficulty": "medium",
+            "question": "一個彈簧的簡諧運動 (Simple Harmonic Motion) 位置函數為 $x(t)=8\\sin(t)$，其中位置單位為 cm，時間單位為 s。\n\n(a) 求速度函數 (Velocity Function) $v(t)$ 與加速度函數 (Acceleration Function) $a(t)$。\n\n(b) 求 $t=\\frac{2\\pi}{3}$ 時的位置、速度與加速度。\n\n(c) 判斷物體在該時刻的運動方向。",
+            "hints": [
+                "速度是位置對時間的一階導數，而加速度是位置對時間的二階導數。",
+                "將 $t=\\frac{2\\pi}{3}$ 代入位置、速度與加速度函數，並根據速度的正負判斷運動方向。"
+            ],
+            "answer": "(a) $v(t)=8\\cos(t)$，$a(t)=-8\\sin(t)$。\n\n(b) $x\\left(\\frac{2\\pi}{3}\\right)=4\\sqrt{3}\\text{ cm}$，$v\\left(\\frac{2\\pi}{3}\\right)=-4\\text{ cm/s}$，$a\\left(\\frac{2\\pi}{3}\\right)=-4\\sqrt{3}\\text{ cm/s}^2$。\n\n(c) 物體正往負方向運動 (Moving to the Left)。"
+        },
+        {
+            "id": "3.3.08",
+            "type": "limit",
+            "difficulty": "medium",
+            "question": "求下列極限 (Limit)：\n\n$$\\lim_{x\\to 0}\\csc(x)\\sin(\\sin(x))$$",
+            "hints": [
+                "利用恆等式 $\\csc(x)=\\frac{1}{\\sin(x)}$ 改寫原式。",
+                "將原式整理成 $\\frac{\\sin(\\sin(x))}{\\sin(x)}$，再利用三角函數的兩個基本極限。"
+            ],
+            "answer": "$$1$$"
+        },
+        {
+            "id": "3.3.09",
+            "type": "limit",
+            "difficulty": "easy",
+            "question": "求下列極限 (Limit)：\n\n$$\\lim_{x\\to 0}\\frac{\\sin(x^2)}{x}$$",
+            "hints": [
+                "將原式改寫成 $\\frac{\\sin(x^2)}{x^2}\\cdot x$。",
+                "利用三角函數的基本極限 $\\lim_{u\\to 0}\\frac{\\sin(u)}{u}=1$。"
+            ],
+            "answer": "$$0$$"
+        },
+        {
+            "id": "3.3.10",
+            "type": "limit",
+            "difficulty": "hard",
+            "question": "一個冰淇淋甜筒 (Ice-Cream Cone) 的形狀由一個半圓 (Semicircle) 和一個等腰三角形 (Isosceles Triangle) 組成。半圓的直徑同時也是等腰三角形的底邊，且等腰三角形的頂角 (Vertex Angle) 為 $\\theta$。令 $A(\\theta)$ 表示半圓的面積，$B(\\theta)$ 表示等腰三角形的面積。求下列極限：\n\n$$\\lim_{\\theta\\to 0^+}\\frac{A(\\theta)}{B(\\theta)}$$",
+            "hints": [
+                "設半圓的半徑為 $r$，先寫出半圓面積 $A(\\theta)$。",
+                "將等腰三角形分成兩個直角三角形，利用頂角的一半 $\\frac{\\theta}{2}$ 表示三角形的高。",
+                "寫出三角形面積 $B(\\theta)$，化簡面積比後利用三角函數的極限求解。"
+            ],
+            "answer": "$$0$$"
+        }
+    ]
+}
