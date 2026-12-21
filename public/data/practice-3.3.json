@@ -97,13 +97,14 @@
             "id": "3.3.10",
             "type": "limit",
             "difficulty": "hard",
-            "question": "一個冰淇淋甜筒的形狀由一個半圓 (Semicircle) 和一個等腰三角形 (Isosceles Triangle) 組成。半圓的直徑同時也是等腰三角形的底邊，且等腰三角形的頂角 (Vertex Angle) 為 $\\theta$。令 $A(\\theta)$ 表示半圓的面積，$B(\\theta)$ 表示等腰三角形的面積。求下列極限：\n\n$$\\lim_{\\theta\\to 0^+}\\frac{A(\\theta)}{B(\\theta)}$$",
+            "question": "一個冰淇淋甜筒的形狀由一個半圓 (Semicircle) 和一個等腰三角形 (Isosceles Triangle) 組成。半圓的直徑 $PQ$ 同時也是等腰三角形 $PQR$ 的底邊，且等腰三角形的頂角 (Vertex Angle) 為 $\\\\theta$。如圖所示，等腰三角形的兩腰長皆為 $10\\\\text{ cm}$。令 $A(\\\\theta)$ 表示半圓的面積，$B(\\\\theta)$ 表示等腰三角形的面積。求下列極限：\\n\\n$$\\\\lim_{\\\\theta\\\\to 0^+}\\\\frac{A(\\\\theta)}{B(\\\\theta)}$$",
             "hints": [
                 "設半圓的半徑為 $r$，先寫出半圓面積 $A(\\theta)$。",
                 "將等腰三角形分成兩個直角三角形，利用頂角的一半 $\\frac{\\theta}{2}$ 表示三角形的高。",
                 "寫出三角形面積 $B(\\theta)$，化簡面積比後利用三角函數的極限求解。"
             ],
-            "answer": "$$0$$"
+            "answer": "$$0$$",
+            "image": "/images/Practice-3.3.10.jpeg"
         }
     ]
 }
