@@ -176,7 +176,7 @@
         "球體體積公式 (Volume of a Sphere) $V = \\frac{4}{3}\\pi r^{3}$",
         "使用連鎖律 (Chain Rule) 將體積對時間的變化率表示成半徑對時間的變化率。"
       ],
-      "answer": "(a) $\\frac{dV}{dr}$ 表示體積相對於半徑的變化率；$\\frac{dV}{dt}$ 表示體積相對於時間的變化率。\n\n(b) $$\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}$$"
+      "answer": "(a) $\\frac{dV}{dr}$ 表示體積相對於半徑的變化率；$\\frac{dV}{dt}$ 表示體積相對於時間的變化率。\n\n(b) $\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}$"
     },
     {
       "id": "3.4.18",
