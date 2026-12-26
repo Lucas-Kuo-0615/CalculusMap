@@ -132,7 +132,7 @@
         "速度是位置函數對時間的一階導數，加速度則是位置函數對時間的二階導數。",
         "利用連鎖律 (Chain Rule) 微分三角函數，並根據簡諧運動的振幅 (Amplitude) 判斷端點處的加速度。"
       ],
-      "answer": "(a) $v(t)=-A\\omega\\sin(\\omega t+\\delta)$。\n\n(b) 當 $\\omega t+\\delta=n\\pi$，其中 $n\\in\\mathbb{Z}$ 時，速度為 $0$。\n\n(c) 端點處的加速度大小為 $A\\omega^2$。"
+      "answer": "(a) $v(t)=-A\\omega\\sin(\\omega t+\\delta)$。\n\n(b) 當 $t=\\frac{n\\pi-\\delta}{\\omega}$，其中 $n\\in\\mathbb{Z}$ 時，速度為 $0$。\n\n(c) 端點處的加速度大小為 $A\\omega^2$。"
     },
     {
       "id": "3.4.14",
@@ -170,7 +170,7 @@
     {
       "id": "3.4.17",
       "type": "related-rates",
-      "difficulty": "medium",
+      "difficulty": "hard",
       "question": "空氣正被注入一個球形氣象氣球 (Spherical Weather Balloon) 中。在任意時間 $t$，氣球的體積為 $V(t)$，半徑為 $r(t)$。\n\n(a) $\\frac{dV}{dr}$ 與 $\\frac{dV}{dt}$ 分別代表什麼意義？\n\n(b) 將 $\\frac{dV}{dt}$ 表示成 $\\frac{dr}{dt}$ 的函數。",
       "hints": [
         "球體體積公式 (Volume of a Sphere) $V = \\frac{4}{3}\\pi r^{3}$",
@@ -193,7 +193,7 @@
     {
       "id": "3.4.19",
       "type": "proof",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "question": "證明偶函數 (Even Function) 的導數必為奇函數 (Odd Function)。",
       "hints": [
         "根據偶函數的定義，從 $f(-x)=f(x)$ 開始，對等式兩邊使用連鎖律 (Chain Rule) 微分。"
@@ -203,7 +203,7 @@
     {
       "id": "3.4.20",
       "type": "proof",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "question": "證明奇函數 (Odd Function) 的導數必為偶函數 (Even Function)。",
       "hints": [
         "根據奇函數的定義，從 $f(-x)=-f(x)$ 開始，對等式兩邊使用連鎖律 (Chain Rule) 微分。"
