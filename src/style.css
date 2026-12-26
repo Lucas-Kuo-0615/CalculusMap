@@ -105,3 +105,13 @@
 .s33-example-figure svg{width:min(100%,680px);max-height:none}
 
 .s31-practice-image img{display:block;width:min(100%,520px);height:auto;max-height:none;object-fit:contain;margin:0 auto;border-radius:8px}
+
+/* Section 3.5: textbook implicit-curve figures in a responsive three-column row. */
+.s35-uploaded-figures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:22px 0;align-items:start}
+.s35-uploaded-figures figure{min-width:0;margin:0;padding:12px 10px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.s35-uploaded-figures img{display:block;width:100%;height:auto;object-fit:contain}
+.s35-uploaded-figures figcaption{margin-top:10px;color:#53647e;font-size:13px;line-height:1.75;text-align:center;overflow-wrap:anywhere}
+.s35-uploaded-figures figcaption b{display:block;margin-bottom:5px;color:#344660;font-size:14px}
+.s35-uploaded-figures .tex-display{margin:4px 0;font-size:.9em}
+.s35-folium-plot{display:block;width:min(100%,680px);height:auto;margin:0 auto}
+@media(max-width:700px){.s35-uploaded-figures{grid-template-columns:1fr;gap:12px}.s35-uploaded-figures figure{max-width:460px;width:100%;margin:0 auto}.s35-uploaded-figures figcaption{font-size:12px}}
