@@ -1,5 +1,5 @@
 import React from 'react';
-import {M,Reveal} from '../../../components/LessonComponents.jsx';
+import React from 'react';\nimport {M,Reveal,PracticeProblem31} from '../../../components/LessonComponents.jsx';
 const base=import.meta.env.BASE_URL;
 function CircleFigure(){return <div className="s31-figure"><svg viewBox="0 0 620 250" role="img" aria-label="圓 x 平方加 y 平方等於 25"><path d="M25 125H595 M310 12V238" stroke="#aab6c8" fill="none"/><circle cx="310" cy="125" r="88" fill="#eaf0fc" fillOpacity=".5" stroke="#4975d0" strokeWidth="3"/><circle cx="363" cy="54" r="4" fill="#d36c62"/><text x="372" y="50" fill="#a34d46" fontSize="13">(3, 4)</text><text x="580" y="143" fill="#65758e">x</text><text x="320" y="20" fill="#65758e">y</text></svg><small>Figure 1｜同一個圓的關係式，可分別描述上半圓與下半圓兩個函數分支。</small></div>}
 function FoliumFigure(){return <div className="s31-figure"><img className="s35-folium-plot" src={base+'images/folium-of-descartes.svg'} alt="Folium of Descartes 隱函數曲線，由數學繪圖軟體繪製"/><small>Figure 2｜使用隱式方程式直接繪出 Folium of Descartes；曲線包含原點附近的迴圈與延伸分支。</small></div>}
@@ -41,5 +41,11 @@ function Section35(){return <div className="s31 s32 s34 s35">
 <p>若式子含有乘積或複合函數，搭配 Product Rule 和 Chain Rule；求二階導數時，再次微分並代回一階導數。</p>
 <div className="s31-subsection"><div className="s31-subheading"><span>01</span><h3>解題流程</h3></div><div className="s31-review"><div className="s31-proof"><h4>Step 1｜確認關係式與題目目標</h4><p>先判斷要求 y′、切線、水平切線，還是 y′′。</p></div><div className="s31-proof"><h4>Step 2｜兩邊同時對 x 微分</h4><p>含 y 的項目乘上 y′；乘積項目要使用 Product Rule。</p></div><div className="s31-proof"><h4>Step 3｜整理並解出 y′</h4><p>把所有 y′ 項目集中、提出共同因子，再解出導數。</p></div><div className="s31-proof"><h4>Step 4｜代入條件並檢查</h4><p>切線題代入指定點；水平切線令 y′=0，再代回原式找點，並檢查分母。</p></div><div className="s31-proof"><h4>Step 5｜求二階導數</h4><p>對 y′ 再微分，仍把 y 當作 x 的函數，最後利用原方程式化簡。</p></div></div></div>
 <h3>常見錯誤</h3><ul><li>把 y 當成常數，錯把 (y²)′ 寫成 0，而不是 <M display={false} tex="2yy'"/>。</li><li>對 xy 微分時漏掉一項；正確結果是 <M display={false} tex="y+xy'"/>。</li><li>找水平切線只令分子為 0，卻沒有檢查分母。</li><li>求二階導數時忘記對 y 的函數部分使用 Chain Rule。</li></ul>
+</section>
+<section className="s31-part">
+<div className="s31-head"><span className="s31-square">5</span><div><h2>Practice Problems</h2><small>練習題｜隱函數微分、一階與二階導數</small></div></div>
+<p>完成本節練習時，請特別留意每次對 x 微分時，凡是含有 y 的函數都要使用 Chain Rule，並乘上 y′。遇到切線或水平切線問題時，除了計算導數，也要回到原方程式確認所求點確實位於曲線上。</p>
+<PracticeProblems35/>
 </section></div>}
+function PracticeProblems35(){const[problems,setProblems]=React.useState(null);const[error,setError]=React.useState("");React.useEffect(()=>{let active=true;fetch(import.meta.env.BASE_URL+"data/practice-3.5.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}).then(d=>{if(active)setProblems(d.problems||[])}).catch(e=>{if(active)setError(e.message)});return()=>{active=false}},[]);if(error)return <p className="s31-data-error">Practice Problems 載入失敗：{error}</p>;if(!problems)return <p className="s31-data-loading">Loading Practice Problems...</p>;return <>{problems.map(p=><PracticeProblem31 key={p.id} problem={p}/>)}</>}
 export default Section35;
