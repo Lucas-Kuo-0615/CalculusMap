@@ -17,7 +17,7 @@ function Section35(){return <div className="s31 s32 s34 s35">
 <p>正號代表上半圓，負號代表下半圓。同一個關係式因此決定了兩個函數分支。整個圓不是單一的 y=f(x) 函數，因為 x=0 時會同時對應 y=5 和 y=-5。</p><CircleFigure/>
 <p>另一個例子是 Folium of Descartes（笛卡兒葉形線）：</p><M tex="x^3+y^3=6xy"/>
 <p>這條曲線和圓不同：若要把它整理成單一的 <M display={false} tex="y=f(x)"/>，必須解一個三次方程式。即使理論上能寫出解，公式也會非常繁複，不適合直接拿來研究斜率。</p><p>請先看 Figure 2。這張圖不是某一條已經解出的函數圖，而是所有滿足 <M display={false} tex="x^3+y^3=6xy"/> 的點所形成的整條曲線。曲線在原點附近形成一個迴圈，並且還有向右上方延伸的分支。這提醒我們：一個隱式方程式可能同時描述多個區域或函數分支，而不一定能簡單寫成單一函數公式。</p><FoliumFigure/><p>課本接著用 Figure 3 展示這條曲線可以在不同區域分別看成函數圖形。換句話說，在適當的 x 範圍內，我們可以把曲線的一小段視為 <M display={false} tex="y=f(x)"/>；只是要先把整個方程式解成這些函數，計算會非常麻煩。接下來要學的技巧，就是避開這個困難：直接從原本的關係式求出局部斜率。</p><p>因此，隱式定義並不是另一種不同的函數規則，而是一種描述 x、y 關係的方式。只要在我們研究的區域內，這個關係確實能讓 y 隨 x 平順地變化，就可以進一步討論它的導數。</p>
-</section>
+<div className="s35-figure-transition"><h3>從「描述曲線」到「求出曲線的斜率」</h3><p>到目前為止，我們知道隱式方程式可以描述整條曲線，也可能包含多個函數分支。接下來的問題是：如果我們只想知道曲線在某一點的切線斜率，是否一定要先把 y 解出來？答案是不必。只要直接對原方程式兩邊同時微分，就能建立 y′ 與 x、y 之間的關係。這個方法稱為隱函數微分（Implicit Differentiation）。</p></div></section>
 <section className="s31-part"><div className="s31-head"><span className="s31-square">2</span><div><h2>Implicit Differentiation</h2><small>隱函數微分</small></div></div>
 <p>方法很直接：把方程式左右兩邊同時對 x 微分。整個過程中，y 要視為 x 的函數。因此只要微分到含 y 的項目，就必須使用 Chain Rule，乘上 y′。</p>
 <div className="s31-subsection"><div className="s31-subheading"><span>01</span><h3>為什麼 (y²)′ 不是單純的 2y？</h3></div><p>因為 y 會隨 x 改變。把 y² 看成外層平方函數套用內層 y(x)，先微分平方得到 2y，再乘上內層導數 y′：</p><M tex="\frac{d}{dx}(y^2)=2y\frac{dy}{dx}=2yy'"/><p>相同道理，(y³)′=3y²y′。而若遇到 xy，則要使用乘積法則，得到 y+xy′。</p></div>
