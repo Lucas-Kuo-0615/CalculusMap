@@ -123,3 +123,7 @@
 .s35-figure-reading{margin:20px 0;padding:18px 22px;border:1px solid #dce6f7;border-radius:12px;background:#f8faff}
 .s35-uploaded-figures figcaption p{margin:10px 0 0;text-align:left;font-size:13px;line-height:1.9;color:#65758e}
 @media(max-width:700px){.s35-figure-transition{padding:16px}.s35-figure-transition p,.s35-figure-reading{font-size:14px}.s35-uploaded-figures figcaption p{font-size:12px}}
+
+/* Keep the Fat Circle illustration inside its figure card. */
+.s35-fat-circle svg{display:block;width:min(100%,680px);height:auto;max-height:460px;margin:0 auto;overflow:hidden}
+.s35-fat-circle{overflow:hidden}
