@@ -115,3 +115,11 @@
 .s35-uploaded-figures .tex-display{margin:4px 0;font-size:.9em}
 .s35-folium-plot{display:block;width:min(100%,680px);height:auto;margin:0 auto}
 @media(max-width:700px){.s35-uploaded-figures{grid-template-columns:1fr;gap:12px}.s35-uploaded-figures figure{max-width:460px;width:100%;margin:0 auto}.s35-uploaded-figures figcaption{font-size:12px}}
+
+/* Section 3.5 teaching transitions and explanatory figure captions. */
+.s35-figure-transition{margin:24px 0;padding:20px 24px;border-left:4px solid #4975d0;border-radius:0 12px 12px 0;background:#f4f7fd}
+.s35-figure-transition h3{margin:0 0 10px;color:#405d91;font:600 17px 'Noto Sans TC',sans-serif}
+.s35-figure-transition p,.s35-figure-reading{font-size:15px;line-height:2.05;color:#53647e}
+.s35-figure-reading{margin:20px 0;padding:18px 22px;border:1px solid #dce6f7;border-radius:12px;background:#f8faff}
+.s35-uploaded-figures figcaption p{margin:10px 0 0;text-align:left;font-size:13px;line-height:1.9;color:#65758e}
+@media(max-width:700px){.s35-figure-transition{padding:16px}.s35-figure-transition p,.s35-figure-reading{font-size:14px}.s35-uploaded-figures figcaption p{font-size:12px}}
