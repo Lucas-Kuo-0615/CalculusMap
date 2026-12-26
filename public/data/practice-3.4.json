@@ -165,7 +165,7 @@
         "先根據 $\\sin(x)$ 的正負將絕對值函數分段，再分別求導數。",
         "注意 $\\sin(x)=0$ 的位置，並檢查這些位置的左右導數是否相等。"
       ],
-      "answer": "(a) 當 $\\sin(x)>0$ 時，$f'(x)=\\cos(x)$；當 $\\sin(x)<0$ 時，$f'(x)=-\\cos(x)$。\n\n(b) $f(x)=|\\sin(x)|$ 的圖形為非負的週期曲線；$f'(x)$ 在各區間交替呈現 $\\cos(x)$ 與 $-\\cos(x)$。\n\n(c) 函數在 $x=n\\pi$，其中 $n\\in\\mathbb{Z}$，不可微。"
+      "answer": "(a) 當 $\\sin(x)>0$ 時，$f'(x)=\\cos(x)$；當 $\\sin(x)<0$ 時，$f'(x)=-\\cos(x)$。\n\n(b) [[ABS_SINE_DERIVATIVE_GRAPH]]\n\n(c) 函數在 $x=n\\pi$，其中 $n\\in\\mathbb{Z}$，不可微。"
     },
     {
       "id": "3.4.17",
