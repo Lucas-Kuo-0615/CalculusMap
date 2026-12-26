@@ -58,7 +58,7 @@ function Section34(){return <div className="s31 s32 s34">
 <p>同樣地，因為 f 在 <M display={false} tex="u=g(a)"/> 可微，外層輸出的改變量滿足：</p>
 <M tex="\Delta y=f'(g(a))\Delta u+\varepsilon_2(\Delta u)\Delta u,\qquad\varepsilon_2(\Delta u)\to0."/>
 <p>把第二式除以 h，並將第一式代入，就能看出總差商由兩段變化率相乘而來：</p>
-<Proof31 title="Chain Rule 的完整證明"><M tex="\begin{aligned}\frac{\Delta y}{h}&=\left[f'(g(a))+\varepsilon_2(\Delta u)\right]\frac{\Delta u}{h}\\&=\left[f'(g(a))+\varepsilon_2(\Delta u)\right]\left[g'(a)+\varepsilon_1(h)\right].\end{aligned}"/><p>當 <M display={false} tex="h\to0"/> 時，因為 g 在 a 可微，所以 <M display={false} tex="\Delta u\to0"/>。因此兩個誤差項都趨近 0：</p><M tex="\begin{aligned}f'(a)&=\lim_{h\to0}\frac{\Delta y}{h}\\&=\left[f'(g(a))+0\right]\left[g'(a)+0\right]\\&=f'(g(a))g'(a).\end{aligned}"/><p>這就證明了鏈鎖律。換句話說，複合函數的瞬時變化率，等於外層函數在目前內層輸出位置的變化率，乘上內層函數在目前輸入位置的變化率。</p></Proof31>
+<Proof31 title="Chain Rule 的完整證明"><M tex="\begin{aligned}\frac{\Delta y}{h}&=\left[f'(g(a))+\varepsilon_2(\Delta u)\right]\frac{\Delta u}{h}\\&=\left[f'(g(a))+\varepsilon_2(\Delta u)\right]\left[g'(a)+\varepsilon_1(h)\right].\end{aligned}"/><p>當 <M display={false} tex="h\to0"/> 時，因為 g 在 a 可微，所以 <M display={false} tex="\Delta u\to0"/>。因此兩個誤差項都趨近 0：</p><M tex="\begin{aligned}F'(a)&=\lim_{h\to0}\frac{\Delta y}{h}\\&=\left[f'(g(a))+0\right]\left[g'(a)+0\right]\\&=f'(g(a))g'(a).\end{aligned}"/><p>這就證明了鏈鎖律。換句話說，複合函數的瞬時變化率，等於外層函數在目前內層輸出位置的變化率，乘上內層函數在目前輸入位置的變化率。</p></Proof31>
 </section>
 
 <section className="s31-part">
