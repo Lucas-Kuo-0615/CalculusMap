@@ -1,5 +1,5 @@
 import React from 'react';
-import React from 'react';\nimport {M,Reveal,PracticeProblem31} from '../../../components/LessonComponents.jsx';
+import {M,Reveal,PracticeProblem31} from '../../../components/LessonComponents.jsx';
 const base=import.meta.env.BASE_URL;
 function CircleFigure(){return <div className="s31-figure"><svg viewBox="0 0 620 250" role="img" aria-label="圓 x 平方加 y 平方等於 25"><path d="M25 125H595 M310 12V238" stroke="#aab6c8" fill="none"/><circle cx="310" cy="125" r="88" fill="#eaf0fc" fillOpacity=".5" stroke="#4975d0" strokeWidth="3"/><circle cx="363" cy="54" r="4" fill="#d36c62"/><text x="372" y="50" fill="#a34d46" fontSize="13">(3, 4)</text><text x="580" y="143" fill="#65758e">x</text><text x="320" y="20" fill="#65758e">y</text></svg><small>Figure 1｜同一個圓的關係式，可分別描述上半圓與下半圓兩個函數分支。</small></div>}
 function FoliumFigure(){return <div className="s31-figure"><img className="s35-folium-plot" src={base+'images/folium-of-descartes.svg'} alt="Folium of Descartes 隱函數曲線，由數學繪圖軟體繪製"/><small>Figure 2｜使用隱式方程式直接繪出 Folium of Descartes；曲線包含原點附近的迴圈與延伸分支。</small></div>}
