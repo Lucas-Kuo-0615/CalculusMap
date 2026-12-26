@@ -1,0 +1,96 @@
+{
+  "section": "3.5",
+  "title": "Practice Problems",
+  "problems": [
+    {
+      "id": "3.5.01",
+      "type": "derivative",
+      "difficulty": "easy",
+      "question": "對隱函數 $x^2+xy+y^2=7$，求導數 $y'$。",
+      "hints": [
+        "將等式兩邊同時對 $x$ 微分。注意 $xy$ 要使用 Product Rule，而 $y^2$ 要使用 Chain Rule。",
+        "整理時，把所有含有 $y'$ 的項目移到同一側，再提出共同因子。"
+      ],
+      "answer": "$$2x+(xy)'+2yy'=0$$\n\n使用 Product Rule，$(xy)'=y+xy'$：\n\n$$2x+y+xy'+2yy'=0$$\n\n整理並解出 $y'$：\n\n$$\boxed{y'=-\\frac{2x+y}{x+2y}}$$"
+    },
+    {
+      "id": "3.5.02",
+      "type": "derivative",
+      "difficulty": "medium",
+      "question": "對 Folium of Descartes $x^3+y^3=6xy$，求導數 $y'$。",
+      "hints": [
+        "對 $x^3$、$y^3$ 分別使用 Power Rule 與 Chain Rule；右側的 $xy$ 使用 Product Rule。",
+        "先將含有 $y'$ 的項目集中，再提出 $y'$。"
+      ],
+      "answer": "兩邊同時對 $x$ 微分：\n\n$$3x^2+3y^2y'=6(y+xy')$$\n\n將含有 $y'$ 的項目移到左側：\n\n$$3y^2y'-6xy'=6y-3x^2$$\n\n提出共同因子並解出導數：\n\n$$3(y^2-2x)y'=3(2y-x^2)$$\n\n$$\\boxed{y'=\\frac{2y-x^2}{y^2-2x}}$$"
+    },
+    {
+      "id": "3.5.03",
+      "type": "tangent",
+      "difficulty": "medium",
+      "question": "曲線 $x^2+4y^2=20$ 通過點 $(2,2)$。求曲線在該點的切線方程式。",
+      "hints": [
+        "先對原方程式兩邊微分，求出 $y'$ 的一般公式。",
+        "將 $(2,2)$ 代入導數公式得到斜率，再使用點斜式。"
+      ],
+      "answer": "兩邊微分：\n\n$$2x+8yy'=0$$\n\n因此：\n\n$$y'=-\\frac{x}{4y}$$\n\n在 $(2,2)$ 的斜率為 $m=-\\frac{2}{8}=-\\frac14$。使用點斜式：\n\n$$y-2=-\\frac14(x-2)$$\n\n所以切線方程式為：\n\n$$\\boxed{x+4y=10}$$"
+    },
+    {
+      "id": "3.5.04",
+      "type": "horizontal-tangent",
+      "difficulty": "hard",
+      "question": "找出曲線 $x^2+4y^2=20$ 上所有切線水平的點。",
+      "hints": [
+        "水平切線代表斜率 $y'=0$。先使用隱函數微分求出 $y'$。",
+        "令導數的分子為 0，再代回原方程式求出對應的 $y$。最後確認分母不為 0。"
+      ],
+      "answer": "對原方程式微分：\n\n$$2x+8yy'=0\\quad\\Longrightarrow\\quad y'=-\\frac{x}{4y}$$\n\n水平切線要求 $y'=0$，因此 $x=0$。代回原方程式：\n\n$$4y^2=20\\quad\\Longrightarrow\\quad y^2=5$$\n\n所以 $y=\\pm\\sqrt5$。兩點的 $y$ 都不為 0，導數公式在這些位置有定義。\n\n$$\\boxed{(0,\\sqrt5)\\text{ 與 }(0,-\\sqrt5)}$$"
+    },
+    {
+      "id": "3.5.05",
+      "type": "second-derivative",
+      "difficulty": "hard",
+      "question": "已知 $x^2+y^2=25$，利用隱函數微分求二階導數 $y''$。答案請以 $x$、$y$ 表示。",
+      "hints": [
+        "先求出一階導數 $y'=-\\frac{x}{y}$。",
+        "對一階導數再次微分。把 $y$ 視為 $x$ 的函數，使用 Quotient Rule 或 Product Rule，並代入一階導數。",
+        "最後使用原方程式 $x^2+y^2=25$ 化簡。"
+      ],
+      "answer": "先對原方程式微分：\n\n$$2x+2yy'=0\\quad\\Longrightarrow\\quad y'=-\\frac{x}{y}$$\n\n再對 $y'$ 微分：\n\n$$y''=-\\frac{y-xy'}{y^2}$$\n\n代入 $y'=-\\frac{x}{y}$：\n\n$$\\begin{aligned}y''&=-\\frac{y+x^2/y}{y^2}\\\\&=-\\frac{x^2+y^2}{y^3}\\\\&=-\\frac{25}{y^3}.\\end{aligned}$$\n\n因此：\n\n$$\\boxed{y''=-\\frac{25}{y^3}}$$"
+    },
+    {
+      "id": "3.5.06",
+      "type": "chain-rule",
+      "difficulty": "hard",
+      "question": "對隱函數 $\\sin(x+y)=y$，求導數 $y'$。請將答案整理成只含 $x$、$y$ 的式子。",
+      "hints": [
+        "左側是複合函數。對 $\\sin(x+y)$ 微分時，外層得到 $\\cos(x+y)$，並乘上內層 $x+y$ 的導數 $1+y'$。",
+        "將含有 $y'$ 的項目集中到等式同一側。"
+      ],
+      "answer": "兩邊對 $x$ 微分：\n\n$$\\cos(x+y)(1+y')=y'$$\n\n展開並整理：\n\n$$\\cos(x+y)=y'[1-\\cos(x+y)]$$\n\n因此：\n\n$$\\boxed{y'=\\frac{\\cos(x+y)}{1-\\cos(x+y)}}$$"
+    },
+    {
+      "id": "3.5.07",
+      "type": "derivative",
+      "difficulty": "medium",
+      "question": "對隱函數 $x^2y+y^3=10$，求導數 $y'$。",
+      "hints": [
+        "第一項 $x^2y$ 是兩個函數的乘積，使用 Product Rule。",
+        "第二項 $y^3$ 使用 Chain Rule。整理時，將含有 $y'$ 的項目提出。"
+      ],
+      "answer": "兩邊微分：\n\n$$2xy+x^2y'+3y^2y'=0$$\n\n將含有 $y'$ 的項目集中並提出：\n\n$$y'(x^2+3y^2)=-2xy$$\n\n所以：\n\n$$\\boxed{y'=-\\frac{2xy}{x^2+3y^2}}$$"
+    },
+    {
+      "id": "3.5.08",
+      "type": "second-derivative",
+      "difficulty": "hard",
+      "question": "已知 Fat Circle $x^4+y^4=16$，求二階導數 $y''$。",
+      "hints": [
+        "先對原方程式微分，求出 $y'=-\\frac{x^3}{y^3}$。",
+        "對一階導數再次微分。微分 $y^3$ 時要使用 Chain Rule，因此會出現 $y'$。",
+        "最後代入一階導數，並使用 $x^4+y^4=16$ 化簡。"
+      ],
+      "answer": "先求一階導數：\n\n$$4x^3+4y^3y'=0\\quad\\Longrightarrow\\quad y'=-\\frac{x^3}{y^3}$$\n\n再次微分：\n\n$$y''=-\\frac{3x^2y^3-3x^3y^2y'}{y^6}$$\n\n代入 $y'=-\\frac{x^3}{y^3}$ 並整理：\n\n$$y''=-\\frac{3x^2(y^4+x^4)}{y^7}$$\n\n由原方程式 $x^4+y^4=16$，得到：\n\n$$\\boxed{y''=-\\frac{48x^2}{y^7}}$$"
+    }
+  ]
+}
