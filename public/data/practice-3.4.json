@@ -1,0 +1,214 @@
+
+{
+  "section": "3.4",
+  "problems": [
+    {
+      "id": "3.4.01",
+      "type": "concept",
+      "difficulty": "easy",
+      "question": "辨識下列函數的內層函數 (Inner Function) 與外層函數 (Outer Function)：\n\n(a) $e^{\\sqrt{x}}$\n\n(b) $\\sin^2(x)$\n\n(c) $\\arctan(\\log_2(x))$",
+      "hints": [
+        "將每個函數視為兩個函數的複合，先找出最內層的運算，再找出最外層的運算。"
+      ],
+      "answer": "(a) 內層函數：$g(x)=\\sqrt{x}$；外層函數：$f(u)=e^u$。\n\n(b) 內層函數：$g(x)=\\sin(x)$；外層函數：$f(u)=u^2$。\n\n(c) 內層函數：$g(x)=\\log_2(x)$；外層函數：$f(u)=\\arctan(u)$。"
+    },
+    {
+      "id": "3.4.02",
+      "type": "derivative",
+      "difficulty": "medium",
+      "question": "求函數 $t(x)=(114x^{514}+520)^{67}$ 的導數 (Derivative)。",
+      "hints": [
+        "將括號內的函數視為內層函數 (Inner Function)，並使用連鎖律 (Chain Rule)。"
+      ],
+      "answer": "$$t'(x)=67(114x^{514}+520)^{66}\\cdot 58596x^{513}$$"
+    },
+    {
+      "id": "3.4.03",
+      "type": "derivative",
+      "difficulty": "medium",
+      "question": "求函數 $g(x)=\\frac{1}{\\sqrt[3]{x^2-1}}$ 的導數 (Derivative)。",
+      "hints": [
+        "先將函數改寫成指數形式，再使用連鎖律 (Chain Rule) 求導數。"
+      ],
+      "answer": "$$g'(x)=-\\frac{2x}{3(x^2-1)^{4/3}}$$"
+    },
+    {
+      "id": "3.4.04",
+      "type": "derivative",
+      "difficulty": "medium",
+      "question": "求函數 $y=e^{x^2-x}$ 的導數 (Derivative)。",
+      "hints": [
+        "使用指數函數的微分公式，並搭配連鎖律 (Chain Rule)。"
+      ],
+      "answer": "$$y'=e^{x^2-x}(2x-1)$$"
+    },
+    {
+      "id": "3.4.05",
+      "type": "derivative",
+      "difficulty": "medium",
+      "question": "求函數 $f(t)=t\\sin(\\pi t)$ 的導數 (Derivative)。",
+      "hints": [
+        "先使用乘積法則 (Product Rule)，再對三角函數部分使用連鎖律 (Chain Rule)。"
+      ],
+      "answer": "$$f'(t)=\\sin(\\pi t)+\\pi t\\cos(\\pi t)$$"
+    },
+    {
+      "id": "3.4.06",
+      "type": "derivative",
+      "difficulty": "medium",
+      "question": "求函數 $y=2^{\\tan(\\theta)}$ 的導數 (Derivative)。",
+      "hints": [
+        "使用指數函數 $a^{u}$ 的微分公式，並對 $\\tan(\\theta)$ 使用連鎖律 (Chain Rule)。"
+      ],
+      "answer": "$$\\frac{dy}{d\\theta}=2^{\\tan(\\theta)}\\ln(2)\\sec^2(\\theta)$$"
+    },
+    {
+      "id": "3.4.07",
+      "type": "derivative",
+      "difficulty": "medium",
+      "question": "求函數 $J(\\theta)=\\tan^2(n\\theta)$ 的導數 (Derivative)，其中 $n$ 為常數。",
+      "hints": [
+        "將函數視為平方函數與正切函數 (Tangent Function) 的複合，連續使用連鎖律 (Chain Rule)。"
+      ],
+      "answer": "$$J'(\\theta)=2n\\tan(n\\theta)\\sec^2(n\\theta)$$"
+    },
+    {
+      "id": "3.4.08",
+      "type": "derivative",
+      "difficulty": "hard",
+      "question": "求下列巢狀根號函數 (Nested Radical Function) 的導數 (Derivative)：\n\n$$y=\\sqrt{x+\\sqrt{x+\\sqrt{x}}}$$",
+      "hints": [
+        "由最外層的平方根開始，逐層使用連鎖律 (Chain Rule) 求導數。"
+      ],
+      "answer": "$$y'=\\frac{1}{2\\sqrt{x+\\sqrt{x+\\sqrt{x}}}}\\left[1+\\frac{1}{2\\sqrt{x+\\sqrt{x}}}\\left(1+\\frac{1}{2\\sqrt{x}}\\right)\\right]$$"
+    },
+    {
+      "id": "3.4.09",
+      "type": "derivative",
+      "difficulty": "hard",
+      "question": "求函數 $g(x)=\\sin\\left(\\frac{e^{2x}-1}{e^x+1}\\right)$ 的導數 (Derivative)。",
+      "hints": [
+        "先對最外層的正弦函數 (Sine Function) 使用連鎖律 (Chain Rule)，再處理括號內的分式。",
+        "可以先利用平方差公式 (Difference of Squares) 化簡分式。"
+      ],
+      "answer": "$$g'(x)=e^x\\cos(e^x-1)$$"
+    },
+    {
+      "id": "3.4.10",
+      "type": "derivative",
+      "difficulty": "medium",
+      "question": "求函數 $f(z)=e^{\\frac{z}{z-1}}$ 的導數 (Derivative)。",
+      "hints": [
+        "先對指數函數使用連鎖律 (Chain Rule)，再利用商數法則 (Quotient Rule) 微分指數部分。"
+      ],
+      "answer": "$$f'(z)=-\\frac{e^{\\frac{z}{z-1}}}{(z-1)^2}$$"
+    },
+    {
+      "id": "3.4.11",
+      "type": "tangent-line",
+      "difficulty": "medium",
+      "question": "求曲線 $y=xe^{-x^2}$ 在點 $(0,0)$ 處的切線方程式 (Equation of the Tangent Line)。",
+      "hints": [
+        "使用乘積法則 (Product Rule) 與連鎖律 (Chain Rule) 求出導數，再代入指定點求切線斜率 (Slope)。"
+      ],
+      "answer": "$$y=x$$"
+    },
+    {
+      "id": "3.4.12",
+      "type": "application",
+      "difficulty": "medium",
+      "question": "已知函數 $h(x)=\\sqrt{4+3f(x)}$，且 $f(1)=7$、$f'(1)=4$，求 $h'(1)$。",
+      "hints": [
+        "使用連鎖律 (Chain Rule) 求出 $h'(x)$，再代入已知的函數值與導數值。"
+      ],
+      "answer": "$$h'(1)=\\frac{6}{5}$$"
+    },
+    {
+      "id": "3.4.13",
+      "type": "application",
+      "difficulty": "medium",
+      "question": "若一個粒子的運動方程式 (Equation of Motion) 為 $s=A\\cos(\\omega t+\\delta)$，則稱此粒子進行簡諧運動 (Simple Harmonic Motion, SHM)。\n\n(a) 求粒子在時間 $t$ 時的速度 (Velocity)。\n\n(b) 粒子的速度在什麼時候為 $0$？\n\n(c) 求粒子在端點 (Endpoint) 處的加速度大小 (Magnitude of Acceleration)。",
+      "hints": [
+        "速度是位置函數對時間的一階導數，加速度則是位置函數對時間的二階導數。",
+        "利用連鎖律 (Chain Rule) 微分三角函數，並根據簡諧運動的振幅 (Amplitude) 判斷端點處的加速度。"
+      ],
+      "answer": "(a) $v(t)=-A\\omega\\sin(\\omega t+\\delta)$。\n\n(b) 當 $\\omega t+\\delta=n\\pi$，其中 $n\\in\\mathbb{Z}$ 時，速度為 $0$。\n\n(c) 端點處的加速度大小為 $A\\omega^2$。"
+    },
+    {
+      "id": "3.4.14",
+      "type": "application",
+      "difficulty": "hard",
+      "question": "若 $f$ 和 $g$ 為題目所附圖形中的函數，令 $u(x)=f(g(x))$、$v(x)=g(f(x))$、$w(x)=g(g(x))$。求下列各導數 (Derivative)，若導數不存在，請解釋原因。\n\n(a) $u'(1)$\n\n(b) $v'(1)$\n\n(c) $w'(2)$",
+      "image": "/images/Practice-3.4.14.jpeg",
+      "hints": [
+        "使用連鎖律 (Chain Rule)：$(f\\circ g)'(x)=f'(g(x))g'(x)$。",
+        "先從圖形讀取函數值與斜率，再判斷複合函數在指定位置是否可微。"
+      ],
+      "answer": "(a) $u'(1)=\\frac{1}{4}$\n\n(b) $v'(1)=-2$\n\n(c) $\\lim_{x\\to 2^-}w'(x)=-\\frac{1}{2}$，而 $\\lim_{x\\to 2^+}w'(x)=1$。由於左右極限不相等，因此 $\\lim_{x\\to 2}w'(x)$ 不存在，故 $w'(2)$ 不存在。"
+    },
+    {
+      "id": "3.4.15",
+      "type": "proof",
+      "difficulty": "medium",
+      "question": "證明絕對值函數 (Absolute Value Function) 的導數為 $\\frac{x}{|x|}$，並解釋為什麼 $|x|$ 在 $x=0$ 處不可微 (Not Differentiable)。",
+      "hints": [
+        "將絕對值函數改寫成平方根形式：$|x|=\\sqrt{x^2}$，再使用連鎖律 (Chain Rule) 求導數。"
+      ],
+      "answer": "由絕對值的定義可知：\n\n$$|x|=\\sqrt{x^2}$$\n\n對兩邊使用連鎖律 (Chain Rule) 微分：\n\n$$\\begin{aligned}\\frac{d}{dx}|x|&=\\frac{d}{dx}\\sqrt{x^2}\\\\&=\\frac{1}{2\\sqrt{x^2}}\\cdot 2x\\\\&=\\frac{x}{\\sqrt{x^2}}\\\\&=\\frac{x}{|x|},\\quad x\\neq 0.\\end{aligned}$$\n\n然而，當 $x=0$ 時，導數不存在，因為左右導數不相等。\n\n左導數 (Left-Hand Derivative)：\n\n$$f'_-(0)=\\lim_{h\\to 0^-}\\frac{|h|-|0|}{h}=\\lim_{h\\to 0^-}\\frac{-h}{h}=-1$$\n\n右導數 (Right-Hand Derivative)：\n\n$$f'_+(0)=\\lim_{h\\to 0^+}\\frac{|h|-|0|}{h}=\\lim_{h\\to 0^+}\\frac{h}{h}=1$$\n\n由於 $f'_-(0)\\neq f'_+(0)$，因此 $|x|$ 在 $x=0$ 處不可微。"
+    },
+    {
+      "id": "3.4.16",
+      "type": "application",
+      "difficulty": "hard",
+      "question": "若 $f(x)=|\\sin(x)|$：\n\n(a) 求 $f'(x)$。\n\n(b) 繪製 $f$ 與 $f'$ 的圖形 (Sketch the Graphs)。\n\n(c) 找出函數 $f$ 不可微的所有點。",
+      "hints": [
+        "先根據 $\\sin(x)$ 的正負將絕對值函數分段，再分別求導數。",
+        "注意 $\\sin(x)=0$ 的位置，並檢查這些位置的左右導數是否相等。"
+      ],
+      "answer": "(a) 當 $\\sin(x)>0$ 時，$f'(x)=\\cos(x)$；當 $\\sin(x)<0$ 時，$f'(x)=-\\cos(x)$。\n\n(b) $f(x)=|\\sin(x)|$ 的圖形為非負的週期曲線；$f'(x)$ 在各區間交替呈現 $\\cos(x)$ 與 $-\\cos(x)$。\n\n(c) 函數在 $x=n\\pi$，其中 $n\\in\\mathbb{Z}$，不可微。"
+    },
+    {
+      "id": "3.4.17",
+      "type": "related-rates",
+      "difficulty": "medium",
+      "question": "空氣正被注入一個球形氣象氣球 (Spherical Weather Balloon) 中。在任意時間 $t$，氣球的體積為 $V(t)$，半徑為 $r(t)$。\n\n(a) $\\frac{dV}{dr}$ 與 $\\frac{dV}{dt}$ 分別代表什麼意義？\n\n(b) 將 $\\frac{dV}{dt}$ 表示成 $\\frac{dr}{dt}$ 的函數。",
+      "hints": [
+        "球體體積公式 (Volume of a Sphere) $V = \\frac{4}{3}\\pi r^{3}$",
+        "使用連鎖律 (Chain Rule) 將體積對時間的變化率表示成半徑對時間的變化率。"
+      ],
+      "answer": "(a) $\\frac{dV}{dr}$ 表示體積相對於半徑的變化率；$\\frac{dV}{dt}$ 表示體積相對於時間的變化率。\n\n(b) $$\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}$$"
+    },
+    {
+      "id": "3.4.18",
+      "type": "proof",
+      "difficulty": "hard",
+      "question": "對於每一條指數曲線 (Exponential Curve) $y=b^x$，其中 $b>0$ 且 $b\\neq 1$，都恰好存在一個點 $(\\alpha,\\beta)$，使得該點處的切線通過原點 (Origin)。證明在所有情況下，皆有 $\\beta=e$。",
+      "hints": [
+        "因為 $(\\alpha,\\beta)$ 位於函數圖形上，所以先利用 $\\beta=b^\\alpha$。",
+        "使用指數函數的微分公式求出切線方程式，再將原點 $(0,0)$ 代入。",
+        "利用指數與自然對數 (Natural Logarithm) 的關係，證明 $b^\\alpha=e$。"
+      ],
+      "answer": "因為點 $(\\alpha,\\beta)$ 位於函數 $y=b^x$ 的圖形上，所以：\n\n$$\\beta=b^\\alpha$$\n\n對函數微分，得到：\n\n$$y'=b^x\\ln(b)$$\n\n因此，在 $x=\\alpha$ 處的切線斜率為 $b^\\alpha\\ln(b)$，切線方程式為：\n\n$$y-b^\\alpha=b^\\alpha\\ln(b)(x-\\alpha)$$\n\n由於切線通過原點 $(0,0)$，代入切線方程式：\n\n$$-b^\\alpha=-\\alpha b^\\alpha\\ln(b)$$\n\n因為 $b>0$，所以 $b^\\alpha>0$，兩邊同除以 $b^\\alpha$，得到：\n\n$$\\alpha\\ln(b)=1$$\n\n兩邊取指數：\n\n$$e^{\\alpha\\ln(b)}=e^1=e$$\n\n利用指數與對數的性質：\n\n$$b^\\alpha=e$$\n\n又因為 $\\beta=b^\\alpha$，因此：\n\n$$\\boxed{\\beta=e}$$\n\nQ.E.D."
+    },
+    {
+      "id": "3.4.19",
+      "type": "proof",
+      "difficulty": "hard",
+      "question": "證明偶函數 (Even Function) 的導數必為奇函數 (Odd Function)。",
+      "hints": [
+        "根據偶函數的定義，從 $f(-x)=f(x)$ 開始，對等式兩邊使用連鎖律 (Chain Rule) 微分。"
+      ],
+      "answer": "已知 $f$ 為偶函數 (Even Function)，因此：\n\n$$f(-x)=f(x)$$\n\n對等式兩邊同時對 $x$ 微分，使用連鎖律 (Chain Rule)：\n\n$$-f'(-x)=f'(x)$$\n\n將等式整理，可得：\n\n$$f'(-x)=-f'(x)$$\n\n這符合奇函數 (Odd Function) 的定義，因此 $f'$ 為奇函數。\n\nQ.E.D."
+    },
+    {
+      "id": "3.4.20",
+      "type": "proof",
+      "difficulty": "hard",
+      "question": "證明奇函數 (Odd Function) 的導數必為偶函數 (Even Function)。",
+      "hints": [
+        "根據奇函數的定義，從 $f(-x)=-f(x)$ 開始，對等式兩邊使用連鎖律 (Chain Rule) 微分。"
+      ],
+      "answer": "已知 $f$ 為奇函數 (Odd Function)，因此：\n\n$$f(-x)=-f(x)$$\n\n對等式兩邊同時對 $x$ 微分，使用連鎖律 (Chain Rule)：\n\n$$-f'(-x)=-f'(x)$$\n\n將等式兩邊同乘以 $-1$，得到：\n\n$$f'(-x)=f'(x)$$\n\n這符合偶函數 (Even Function) 的定義，因此 $f'$ 為偶函數。\n\nQ.E.D."
+    }
+  ]
+}
