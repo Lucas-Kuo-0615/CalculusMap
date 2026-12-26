@@ -1,129 +1,51 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap');:root{font-family:'Inter','Noto Sans TC',sans-serif;color:#26364e;background:#f7f8fc;--blue:#4975d0;--line:#e3e8f2;--mono:'DM Mono',monospace}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0}button,a{font:inherit}button{cursor:pointer;color:inherit}a{color:inherit;text-decoration:none}header{height:76px;padding:0 8%;display:flex;align-items:center;border-bottom:1px solid var(--line);gap:70px;background:#fbfcff;position:relative;z-index:5}.logo{font-size:13px;font-weight:700;letter-spacing:.12em;display:flex;align-items:center;gap:9px}.logo>span:last-child{font-weight:400;color:#8997ad;margin-left:-7px}.mark{border:1px solid #a9bde7;color:var(--blue);width:32px;height:32px;border-radius:50%;display:grid;place-items:center}nav{display:flex;gap:30px}nav button{border:0;background:none;font-size:12px;color:#71809a;padding:28px 0;border-bottom:2px solid transparent}nav button:hover,nav button.active{color:var(--blue);border-color:var(--blue)}header>small{margin-left:auto;font:9px var(--mono);letter-spacing:.1em;color:#929eb2}.mobile{display:none;border:0;background:none;color:var(--blue)}.mobile-nav{display:none}.home{min-height:calc(100vh - 146px);padding:75px 10% 80px;display:grid;grid-template-columns:1fr 1fr;align-items:center}.home-copy>label,.page-intro>label{font:10px var(--mono);letter-spacing:.15em;color:var(--blue)}.home h1{font:500 clamp(43px,5vw,65px)/1.34 'Noto Sans TC',serif;margin:24px 0 16px;color:#293b57}.home h1 em,.page-intro h1 em{font-family:'Noto Sans TC','Noto Sans TC',serif;color:var(--blue)}.home-copy>p,.page-intro>p{font-size:13px;line-height:2;color:#7d8ba2;max-width:490px}.home-actions{display:flex;gap:24px;align-items:center;margin-top:30px}.primary,.secondary{display:inline-flex;align-items:center;gap:18px;padding:13px 18px;font-size:11px}.primary{border:1px solid var(--blue);background:var(--blue);color:white}.primary:hover{background:#3764c0}.secondary{border:1px solid #d9e2f3;background:transparent;color:#5475b6}.home-meta{display:flex;align-items:center;gap:9px;margin-top:48px;font:9px var(--mono);letter-spacing:.06em;color:#96a2b5}.hero-visual{height:390px;position:relative;display:grid;place-items:center}.hero-visual svg{width:100%;position:relative;z-index:1}.visual-ring{position:absolute;border:1px solid #e2e8f4;border-radius:50%;transform:rotate(-25deg)}.ring-a{width:430px;height:270px}.ring-b{width:350px;height:220px;transform:rotate(35deg)}.visual-note{position:absolute;top:20px;left:0;background:#fff;border:1px solid var(--line);padding:13px 16px;z-index:2;box-shadow:0 10px 30px #284a8310}.visual-note small{display:block;font:8px var(--mono);letter-spacing:.1em;color:#91a0b8}.visual-note strong{display:block;font:italic 23px Georgia;color:var(--blue);margin-top:7px}.visual-caption{position:absolute;bottom:5px;left:8%;font:9px var(--mono);letter-spacing:.1em;color:#9ba8bb}.page-wrap{max-width:1180px;margin:0 auto;padding:72px 40px 90px;min-height:calc(100vh - 146px)}.page-intro{margin-bottom:38px}.page-intro h1{font:500 43px 'Noto Sans TC',serif;margin:16px 0 8px;color:#2c3c56}.page-intro>p{margin:0}.page-intro.compact{margin:28px 0 30px}.page-intro.compact h1{font-size:34px}.chapter-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.chapter-card{position:relative;text-align:left;min-height:160px;padding:21px 22px;border:1px solid var(--line);background:#fff;display:flex;flex-direction:column;align-items:flex-start;transition:.2s}.chapter-card:hover{border-color:#9bb3e8;transform:translateY(-3px);box-shadow:0 12px 30px #315a9b12}.chapter-no,.tool-no{font:9px var(--mono);letter-spacing:.1em;color:var(--blue)}.chapter-card strong{font:500 17px 'Noto Sans TC',serif;margin-top:17px;color:#33445f}.chapter-zh{font-size:10px;color:#8b98ac;margin-top:6px}.chapter-card i{position:absolute;right:20px;bottom:20px;color:var(--blue)}.back{display:inline-flex;align-items:center;gap:8px;border:0;background:none;color:#7184a4;font:9px var(--mono);letter-spacing:.08em;padding:0}.back:hover{color:var(--blue)}.section-list{border-top:1px solid var(--line)}.section-card{width:100%;display:flex;align-items:center;gap:22px;padding:19px 17px;border:0;border-bottom:1px solid var(--line);background:#fff;text-align:left;transition:.15s}.section-card:hover{background:#f0f4fc}.section-card>span{font:15px 'Noto Sans TC',serif;color:var(--blue);min-width:38px}.section-card>div{display:flex;flex-direction:column;gap:5px}.section-card strong{font:500 14px 'Noto Sans TC',serif;color:#344660}.section-card small{font-size:10px;color:#8996aa}.section-card>svg{margin-left:auto;color:var(--blue)}.edition-note{font-size:10px;color:#9aa6b8;margin-top:16px}.coming-panel{border:1px solid var(--line);background:#fff;padding:40px;text-align:center;color:var(--blue)}.coming-panel h2{font:500 20px 'Noto Sans TC',serif;color:#344660}.coming-panel p{max-width:570px;margin:0 auto 22px;font-size:12px;line-height:2;color:#8290a6}.tool-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.tool-card{background:#fff;border:1px solid var(--line);padding:23px;min-height:225px;position:relative}.tool-icon{width:43px;height:43px;border:1px solid #dce5f6;background:#f2f5fc;color:var(--blue);display:grid;place-items:center;margin-bottom:19px}.tool-no{position:absolute;right:22px;top:27px;color:#a0aec5}.tool-card h2{font:500 17px 'Noto Sans TC',serif;color:#344660;margin:0 0 5px}.tool-card h3{font:500 12px 'Noto Sans TC',serif;color:var(--blue);margin:0}.tool-card p{font-size:11px;line-height:1.8;color:#8290a4;margin-top:13px}.planned{display:inline-block;margin-top:5px;padding:5px 8px;background:#f0f4fc;color:#6f8dc9;font:8px var(--mono);letter-spacing:.1em}.lesson-wrap{max-width:950px}.lesson{margin-top:28px;background:#fff;border:1px solid var(--line);padding:42px 50px}.lesson-kicker{font:9px var(--mono);letter-spacing:.1em;color:var(--blue)}.lesson h1{font:500 30px 'Noto Sans TC',serif;color:#2d405e;margin:22px 0 7px}.english{font:italic 14px 'Noto Sans TC',serif;color:#8795aa}.lesson-desc{font-size:12px;color:#77869e;line-height:1.9;margin:22px 0}.lesson-rule{border-top:1px solid var(--line);margin:25px 0}.block-label{font:500 12px 'Noto Sans TC',serif;color:#4e6da8}.block-label small{font:8px var(--mono);color:#a0acc0;margin-left:8px}.body-copy{font-size:12px;line-height:2;color:#73829a}.math{background:#f1f5fc;border:1px solid #e3eafa;text-align:center;padding:20px;margin:18px 0 25px}.math small{display:block;font:8px var(--mono);letter-spacing:.12em;color:#91a4ca}.math strong{display:block;font:italic 25px Georgia;color:var(--blue);margin:12px}.math span{font-size:10px;color:#8594ac}.lesson-bottom{display:grid;grid-template-columns:1fr 1fr;gap:30px}.lesson-bottom ul{font-size:11px;line-height:2.2;color:#7e8ca2;padding-left:18px}.related{width:100%;display:flex;justify-content:space-between;align-items:center;padding:8px 0;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;font-size:11px;color:#7185a8}.related:hover{color:var(--blue)}.lesson-switch{display:flex;justify-content:space-between;margin-top:14px}.lesson-switch button{border:0;background:none;color:var(--blue);font-size:11px;padding:10px}.lesson-switch button:disabled{color:#b9c2d1;cursor:not-allowed}footer{height:70px;border-top:1px solid var(--line);padding:0 8%;display:flex;justify-content:space-between;align-items:center;background:#fbfcff}footer b{font-size:11px;letter-spacing:.1em;color:#50688f}footer small{font:8px var(--mono);letter-spacing:.08em;color:#9ba8bb}@media(max-width:800px){header{padding:0 5%;gap:35px}.home{padding:55px 7%;grid-template-columns:1fr}.hero-visual{height:300px;margin-top:20px}.page-wrap{padding:55px 5% 70px}.chapter-grid,.tool-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){header{height:65px;gap:0}header nav,header>small{display:none}.mobile{display:block;margin-left:auto}.mobile-nav{display:flex;position:absolute;top:64px;left:0;right:0;padding:14px 5%;background:#fff;border-bottom:1px solid var(--line);gap:22px}.mobile-nav button{border:0;background:none;color:var(--blue);padding:8px}.home{padding:48px 7%;min-height:auto}.home h1{font-size:43px}.home-actions{gap:12px;flex-wrap:wrap}.hero-visual{height:245px}.ring-a{width:290px;height:185px}.page-intro h1{font-size:34px}.chapter-grid,.tool-grid{grid-template-columns:1fr}.chapter-card{min-height:135px}.section-card{gap:12px;padding:16px 8px}.section-card strong{font-size:12px}.section-card small{line-height:1.6}.lesson{padding:27px 6%}.lesson h1{font-size:24px}.lesson-bottom{grid-template-columns:1fr;gap:15px}footer{height:auto;min-height:70px;padding:15px 5%;gap:12px;flex-wrap:wrap}footer small:nth-child(2){display:none}}
-/* Softer, more rounded interface */
-.mark,.primary,.secondary,.chapter-card,.coming-panel,.tool-card,.tool-icon,.lesson,.math,.visual-note,.section-card,.planned{border-radius:12px}
-.primary,.secondary{border-radius:999px}
-.chapter-card,.tool-card,.lesson,.coming-panel{border-radius:16px}
-.visual-note{border-radius:14px}
-.section-card{border-radius:10px}
+import React from 'react';
+import {M,Reveal} from '../../../components/LessonComponents.jsx';
+const base=import.meta.env.BASE_URL;
+function CircleFigure(){return <div className="s31-figure"><svg viewBox="0 0 620 250" role="img" aria-label="圓 x 平方加 y 平方等於 25"><path d="M25 125H595 M310 12V238" stroke="#aab6c8" fill="none"/><circle cx="310" cy="125" r="88" fill="#eaf0fc" fillOpacity=".5" stroke="#4975d0" strokeWidth="3"/><circle cx="363" cy="54" r="4" fill="#d36c62"/><text x="372" y="50" fill="#a34d46" fontSize="13">(3, 4)</text><text x="580" y="143" fill="#65758e">x</text><text x="320" y="20" fill="#65758e">y</text></svg><small>Figure 1｜同一個圓的關係式，可分別描述上半圓與下半圓兩個函數分支。</small></div>}
+function FoliumFigure(){return <div className="s31-figure"><img className="s35-folium-plot" src={base+'images/folium-of-descartes.svg'} alt="Folium of Descartes 隱函數曲線，由數學繪圖軟體繪製"/><small>Figure 2｜使用隱式方程式直接繪出 Folium of Descartes；曲線包含原點附近的迴圈與延伸分支。</small></div>}
+function FoliumTangentFigures(){const pts=[];for(let i=0;i<=500;i++){const t=0.001+i/500*9.999;const x=6*t/(1+t*t*t),y=6*t*t/(1+t*t*t);pts.push([70+x*48,220-y*48]);}const d=pts.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+','+p[1].toFixed(1)).join(' ');return <><div className="s31-figure"><svg viewBox="0 0 620 270" role="img" aria-label="Folium 在三三點的切線"><path d="M35 220H590 M70 245V18" stroke="#aab6c8" fill="none"/><path d={d} stroke="#4975d0" strokeWidth="3" fill="none"/><path d="M138 0L358 220" stroke="#d36c62" strokeWidth="2.4" strokeDasharray="7 5"/><circle cx={70+3*48} cy={220-3*48} r="5" fill="#26364e"/><text x="225" y="65" fill="#26364e" fontSize="12">(3, 3)</text><text x="580" y="238" fill="#65758e">x</text><text x="80" y="24" fill="#65758e">y</text></svg><small>Figure 4｜Folium 在 (3,3) 的切線斜率為 −1，切線方程式為 x+y=6。</small></div><div className="s31-figure"><svg viewBox="0 0 620 270" role="img" aria-label="Folium 第一象限水平切線"><path d="M35 220H590 M70 245V18" stroke="#aab6c8" fill="none"/><path d={d} stroke="#4975d0" strokeWidth="3" fill="none"/><path d="M70 67H560" stroke="#d36c62" strokeWidth="2.4" strokeDasharray="7 5"/><circle cx={70+Math.cbrt(16)*48} cy={220-2*Math.cbrt(4)*48} r="5" fill="#26364e"/><text x="240" y="56" fill="#26364e" fontSize="12">(2.5198, 3.1748)</text><text x="580" y="238" fill="#65758e">x</text><text x="80" y="24" fill="#65758e">y</text></svg><small>Figure 5｜第一象限的水平切線點約為 (2.5198, 3.1748)。</small></div></>}
+function UploadedFigures(){return <div className="s35-uploaded-figures">
+<figure><img src={base+'images/Lesson-3.4.2-1.jpeg'} alt="Figure 3 implicit curve"/><figcaption><b>Figure 3</b><M tex="(x^2-1)(x^2-4)(x^2-9)=y^2(y^2-4)(y^2-9)"/><p>這是一條由 x、y 的多項式關係所決定的代數曲線。方程式同時含有 x² 與 y²，因此對 x 或 y 的正負變號具有對稱結構；多個因式相乘，也讓曲線可能形成多段分支與封閉區域。它示範了即使沒有簡單的 y=f(x)，方程式仍能完整描述一條曲線。</p></figcaption></figure>
+<figure><img src={base+'images/Lesson-3.4.2-2.jpeg'} alt="Figure 4 implicit curve"/><figcaption><b>Figure 4</b><M tex="\cos(x^2-\sin y)=\sin(y^2-\sin x)"/><p>這個關係把平方項與正弦函數、餘弦函數交錯組合。因為三角函數會反覆振盪，曲線的彎曲與分支不容易只靠代數整理看出來；電腦繪圖讓我們直接觀察滿足等式的點如何排列。</p></figcaption></figure>
+<figure><img src={base+'images/Lesson-3.4.2-3.jpeg'} alt="Figure 5 implicit curve"/><figcaption><b>Figure 5</b><M tex="\sin(xy)=\sin x+\sin y"/><p>左側的正弦函數作用在乘積 xy 上，右側則是 x、y 各自的正弦值相加。x 和 y 因此不是分開決定，而是透過乘積與三角函數彼此牽動；這會產生相當複雜的隱式曲線。</p></figcaption></figure>
+</div>}
+function FatCircle(){return <div className="s31-figure s35-fat-circle"><svg viewBox="0 0 620 420" role="img" aria-label="x 的四次方加 y 的四次方等於 16"><path d="M25 210H595 M310 15V405" stroke="#aab6c8" fill="none"/><path d={Array.from({length:721},(_,i)=>{const t=2*Math.PI*i/720;const x=2*Math.sign(Math.cos(t))*Math.sqrt(Math.abs(Math.cos(t)));const y=2*Math.sign(Math.sin(t))*Math.sqrt(Math.abs(Math.sin(t)));return [310+x*88,210-y*88]}).map((p,i)=>(i?'L':'M')+p[0].toFixed(2)+','+p[1].toFixed(2)).join(' ')+' Z'} fill="#eaf0fc" stroke="#4975d0" strokeWidth="3"/></svg><small>Figure 10｜x⁴+y⁴=16 的圖形比半徑 2 的圓更寬、更平，因此稱為 fat circle。</small></div>}
+function Section35(){return <div className="s31 s32 s34 s35">
+<section className="s31-part"><div className="s31-head"><span className="s31-square">1</span><div><h2>Implicitly Defined Functions</h2><small>隱函數的定義</small></div></div>
+<p>我們常把函數寫成 <M display={false} tex="y=f(x)"/>，這種寫法直接告訴我們如何由 x 算出 y，稱為顯函數（Explicit Function）。例如 <M display={false} tex="y=x^2+1"/>。但有些曲線只給出 x 和 y 之間的關係，例如 <M display={false} tex="x^2+y^2=25"/>，並沒有直接把 y 單獨留在等號一側。這種關係稱為隱式定義（Implicit Definition）。</p>
+<p>試著把圓的方程式解出 y：</p><M tex="y^2=25-x^2\quad\Longrightarrow\quad y=\pm\sqrt{25-x^2}"/>
+<p>正號代表上半圓，負號代表下半圓。同一個關係式因此決定了兩個函數分支。整個圓不是單一的 y=f(x) 函數，因為 x=0 時會同時對應 y=5 和 y=-5。</p><CircleFigure/>
+<p>另一個例子是 Folium of Descartes（笛卡兒葉形線）：</p><M tex="x^3+y^3=6xy"/>
+<p>這條曲線和圓不同：若要把它整理成單一的 <M display={false} tex="y=f(x)"/>，必須解一個三次方程式。即使理論上能寫出解，公式也會非常繁複，不適合直接拿來研究斜率。</p><p>請先看 Figure 2。這張圖不是某一條已經解出的函數圖，而是所有滿足 <M display={false} tex="x^3+y^3=6xy"/> 的點所形成的整條曲線。曲線在原點附近形成一個迴圈，並且還有向右上方延伸的分支。這提醒我們：一個隱式方程式可能同時描述多個區域或函數分支，而不一定能簡單寫成單一函數公式。</p><FoliumFigure/><p>課本接著用 Figure 3 展示這條曲線可以在不同區域分別看成函數圖形。換句話說，在適當的 x 範圍內，我們可以把曲線的一小段視為 <M display={false} tex="y=f(x)"/>；只是要先把整個方程式解成這些函數，計算會非常麻煩。接下來要學的技巧，就是避開這個困難：直接從原本的關係式求出局部斜率。</p><p>因此，隱式定義並不是另一種不同的函數規則，而是一種描述 x、y 關係的方式。只要在我們研究的區域內，這個關係確實能讓 y 隨 x 平順地變化，就可以進一步討論它的導數。</p>
+<div className="s35-figure-transition"><h3>從「描述曲線」到「求出曲線的斜率」</h3><p>到目前為止，我們知道隱式方程式可以描述整條曲線，也可能包含多個函數分支。接下來的問題是：如果我們只想知道曲線在某一點的切線斜率，是否一定要先把 y 解出來？答案是不必。只要直接對原方程式兩邊同時微分，就能建立 y′ 與 x、y 之間的關係。這個方法稱為隱函數微分（Implicit Differentiation）。</p></div></section>
+<section className="s31-part"><div className="s31-head"><span className="s31-square">2</span><div><h2>Implicit Differentiation</h2><small>隱函數微分</small></div></div>
+<p>方法很直接：把方程式左右兩邊同時對 x 微分。整個過程中，y 要視為 x 的函數。因此只要微分到含 y 的項目，就必須使用 Chain Rule，乘上 y′。</p>
+<div className="s31-subsection"><div className="s31-subheading"><span>01</span><h3>為什麼 (y²)′ 不是單純的 2y？</h3></div><p>因為 y 會隨 x 改變。把 y² 看成外層平方函數套用內層 y(x)，先微分平方得到 2y，再乘上內層導數 y′：</p><M tex="\frac{d}{dx}(y^2)=2y\frac{dy}{dx}=2yy'"/><p>相同道理，(y³)′=3y²y′。而若遇到 xy，則要使用乘積法則，得到 y+xy′。</p></div>
+<div className="s31-subsection"><div className="s31-subheading"><span>02</span><h3>隱函數微分的解題流程</h3></div><div className="s31-review"><div className="s31-proof"><h4>Step 1｜兩邊同時對 x 微分</h4><p>等式左右兩側都要微分；常數的導數是 0。</p></div><div className="s31-proof"><h4>Step 2｜含 y 的項目乘上 y′</h4><p>例如 y³ 變成 3y²y′；xy 則要用乘積法則。</p></div><div className="s31-proof"><h4>Step 3｜集中所有 y′ 項目</h4><p>把含 y′ 的項目移到同一側，其餘項目移到另一側，仔細檢查正負號。</p></div><div className="s31-proof"><h4>Step 4｜提出 y′ 並解出導數</h4><p>提出共同因子 y′，再除以它前面的係數。最後留意分母不能為 0 的位置。</p></div></div></div>
+<div className="s31-example"><div className="s31-example-title">Example 1｜圓的隱函數微分與切線</div><div className="s31-question">已知 <M display={false} tex="x^2+y^2=25"/>，求 y′，並求曲線在 (3,4) 的切線方程式。</div>
+<Reveal label="Show hint"><p>兩邊同時微分。y² 微分時要使用 Chain Rule，乘上 y′。求出導數後，再代入切點座標。</p></Reveal>
+<Reveal label="Show complete solution"><p><b>Step 1｜兩邊同時微分。</b></p><M tex="\frac{d}{dx}(x^2+y^2)=\frac{d}{dx}(25)"/><p><b>Step 2｜逐項微分。</b> x² 的導數是 2x；y² 的導數是 2yy′：</p><M tex="2x+2yy'=0"/><p><b>Step 3｜解出 y′。</b> 把 2x 移到右側，再除以 2y：</p><M tex="2yy'=-2x\quad\Longrightarrow\quad\boxed{y'=-\frac{x}{y}}"/><p>這個導數同時適用於圓的上半部與下半部，因為我們從未選定正號或負號。這正是隱函數微分的第一個優點：不必先決定要使用上半圓或下半圓，就能直接從整個圓的方程式求出斜率關係。</p><p><b>Step 4｜求 (3,4) 的切線。</b> 代入 x=3、y=4，斜率為：</p><M tex="m=-\frac34"/><p>使用點斜式：</p><M tex="y-4=-\frac34(x-3)\quad\Longrightarrow\quad\boxed{3x+4y=25}"/><p><b>和先解出 y 再微分比較：</b>若先取上半圓 <M display={false} tex="y=\sqrt{25-x^2}"/>，再用 Chain Rule 也會得到相同斜率。但隱函數微分不必先解出 y，處理整條關係式更直接。</p></Reveal></div>
+<div className="s31-example"><div className="s31-example-title">Example 2｜Folium of Descartes 的切線與水平切線</div><div className="s31-question">對曲線 <M display={false} tex="x^3+y^3=6xy"/>：(a) 求 y′；(b) 求 (3,3) 的切線；(c) 找出第一象限中切線水平的點。</div>
+<Reveal label="Show hint"><p>y³ 使用 Chain Rule；6xy 使用 Product Rule。水平切線代表 y′=0，但也要檢查分母不為 0。</p></Reveal>
+<Reveal label="Show complete solution"><p><b>(a) 求導數。</b> 兩邊微分：</p><M tex="3x^2+3y^2y'=6(xy'+y)"/><p>把 y′ 的項目集中：</p><M tex="3y^2y'-6xy'=6y-3x^2"/><p>提出 y′，再除以共同係數：</p><M tex="3(y^2-2x)y'=3(2y-x^2)\quad\Longrightarrow\quad\boxed{y'=\frac{2y-x^2}{y^2-2x}}"/><p>這個公式讓我們只要知道曲線上一點的座標，就能算出該點的切線斜率。不過，這個公式的分母是 <M display={false} tex="y^2-2x"/>；當分母為 0 時，這個表示法就不能直接給出有限的斜率。因此使用導數公式時，也要留意它的適用位置。</p><p><b>(b) 求 (3,3) 的切線。</b> 代入：</p><M tex="y'=\frac{2(3)-3^2}{3^2-2(3)}=-1"/><p>斜率是 -1，因此切線為：</p><M tex="y-3=-(x-3)\quad\Longrightarrow\quad\boxed{x+y=6}"/><p><b>(c) 找水平切線。</b> 令分子等於 0：</p><M tex="2y-x^2=0\quad\Longrightarrow\quad y=\frac{x^2}{2}"/><p>代回原始曲線方程式：</p><M tex="x^3+\left(\frac{x^2}{2}\right)^3=6x\left(\frac{x^2}{2}\right)"/><p>整理得：</p><M tex="x^3+\frac{x^6}{8}=3x^3\quad\Longrightarrow\quad x^3=16"/><p>因為在第一象限，取正根：</p><M tex="x=\sqrt[3]{16}=2\sqrt[3]{2},\qquad y=\frac{x^2}{2}=2\sqrt[3]{4}"/><p>所以水平切線點約為 <M display={false} tex="(2.5198,3.1748)"/>。這個點代回原方程式也會成立。</p></Reveal></div>
+<div className="s31-example"><div className="s31-example-title">Example 3｜結合 Chain Rule 與 Product Rule</div><div className="s31-question">求隱函數 <M display={false} tex="\sin(x+y)=y^2\cos x"/> 的導數 y′。</div>
+<Reveal label="Show hint"><p>左側正弦函數的內層是 x+y，所以導數會乘上 1+y′。右側是兩個函數相乘，使用 Product Rule。</p></Reveal>
+<Reveal label="Show complete solution"><p><b>Step 1｜微分左側。</b></p><M tex="\frac{d}{dx}\sin(x+y)=\cos(x+y)(1+y')"/><p><b>Step 2｜微分右側。</b> 使用乘積法則，並記得 y² 的導數：</p><M tex="\frac{d}{dx}(y^2\cos x)=2yy'\cos x-y^2\sin x"/><p>所以：</p><M tex="\cos(x+y)(1+y')=2yy'\cos x-y^2\sin x"/><p><b>Step 3｜集中 y′ 項目。</b></p><M tex="y'\bigl(2y\cos x-\cos(x+y)\bigr)=\cos(x+y)+y^2\sin x"/><p><b>Step 4｜解出 y′。</b></p><M tex="\boxed{y'=\frac{\cos(x+y)+y^2\sin x}{2y\cos x-\cos(x+y)}}"/><p>這題同時用到 Chain Rule 和 Product Rule。先辨認左右兩側的結構，再分別微分，會比一開始就硬展開整個式子清楚。</p></Reveal></div><p>Example 3 也展示了隱函數微分能處理更複雜的組合。左邊的 <M display={false} tex="\sin(x+y)"/> 要使用 Chain Rule，右邊的 <M display={false} tex="y^2\cos x"/> 則同時需要 Product Rule 和 Chain Rule。這種情況下，先辨認每一側的運算結構，再逐項微分，最後把含 y′ 的項目整理在一起，是最可靠的做法。</p><div className="s35-figure-transition"><h3>從可計算的例題，走向更複雜的隱式曲線</h3><p>前面的例題讓我們看到，隱函數微分可以求出曲線在指定點的斜率，甚至能找出切線水平的位置。但隱式方程式不一定都像圓或 Folium 一樣容易辨認形狀。下面三張圖是課本利用電腦繪製的其他隱式曲線；它們的方程式包含多項式與三角函數，若硬要先解出 y，通常會得到非常複雜的表示式，甚至無法用簡單的初等函數表示。</p><p>閱讀這三張圖時，請把注意力放在「方程式如何限制 x、y 的組合」：每一個圖上的點都必須同時滿足對應的方程式。圖形可能包含多個分支、封閉區域或反覆彎曲的部分；這些形狀都由同一條隱式關係所決定。</p></div><UploadedFigures/><p className="s35-figure-reading"><b>如何閱讀 Figure 3–5？</b> 這三張圖的重點不是要你從圖形猜出一個簡單的 y=f(x)，而是觀察隱式方程式即使很複雜，仍然能定義出可視化的曲線。若要研究其中某一點的切線，只需對該方程式兩邊對 x 微分，並把 y 視為 x 的函數；不必先把整條曲線解成顯函數。課本將這些圖放在此處，是為了讓你看到隱函數微分的適用範圍遠比圓或簡單代數曲線廣泛。Exercises 45–46 會讓你進一步建立並探索這類特殊曲線。</p><p>Example 3 也說明了同一個觀念：計算得到的導數可以告訴我們曲線在某一點的精確斜率；若搭配電腦繪製的曲線圖，就能用圖形檢查斜率的方向與大小是否合理。圖形提供直觀檢查，微分則提供精確結果，兩者互相補足，而不是用圖形取代推導。</p></section>
+<section className="s31-part"><div className="s31-head"><span className="s31-square">3</span><div><h2>Second Derivatives of Implicit Functions</h2><small>隱函數的二階導數</small></div></div>
+<p>求出一階導數後，我們知道曲線在每一點的切線斜率；但若想知道斜率本身如何改變，就需要再微分一次，得到二階導數 y′′。這次微分時，y 仍然是 x 的函數，因此不能把 y 當成常數；Chain Rule 和 Quotient Rule 仍然會用到。</p><p>本節接著用 <M display={false} tex="x^4+y^4=16"/> 作為例子。這條曲線看起來像被拉寬、壓平的圓，因此稱為 Fat Circle。透過它，我們會看到如何從一階導數繼續求二階導數，並利用原方程式把結果化簡。</p>
+<div className="s31-example"><div className="s31-example-title">Example 4｜Fat Circle 的二階導數</div><div className="s31-question">已知 <M display={false} tex="x^4+y^4=16"/>，求 y′′。</div>
+<Reveal label="Show hint"><p>先求 y′，再對 <M display={false} tex="-x^3/y^3"/> 使用 Quotient Rule。微分 y³ 時，別忘記乘上 y′。</p></Reveal>
+<Reveal label="Show complete solution"><p><b>Step 1｜先求一階導數。</b></p><M tex="4x^3+4y^3y'=0\quad\Longrightarrow\quad y'=-\frac{x^3}{y^3}"/><p><b>Step 2｜對 y′ 再微分。</b></p><M tex="y''=-\frac{3x^2y^3-x^3(3y^2y')}{y^6}"/><p>將分子整理：</p><M tex="y''=-\frac{3x^2y^3-3x^3y^2y'}{y^6}"/><p><b>Step 3｜代入一階導數。</b> 以 <M display={false} tex="y'=-x^3/y^3"/> 代換：</p><M tex="\begin{aligned}y''&=-\frac{3x^2y^3+3x^6/y}{y^6}\\&=-\frac{3x^2y^4+3x^6}{y^7}\\&=-\frac{3x^2(y^4+x^4)}{y^7}.\end{aligned}"/><p><b>Step 4｜使用原方程式簡化。</b> 因為 x⁴+y⁴=16：</p><M tex="\boxed{y''=-\frac{3x^2(16)}{y^7}=-\frac{48x^2}{y^7}}"/><p>求導後仍可回頭使用原始方程式，這一步能大幅簡化二階導數。</p></Reveal><FatCircle/></div></section>
+<section className="s31-part"><div className="s31-head"><span className="s31-square">4</span><div><h2>Section Review</h2><small>本節總整理與解題檢查</small></div></div>
+<p>本節從圓和 Folium 開始，逐步說明一個重要想法：函數不一定要先寫成 <M display={false} tex="y=f(x)"/>，才能研究它的變化。只要 x、y 之間有一個可微分的關係式，我們就能直接對等式兩邊微分，求出曲線的切線斜率；若再微分一次，還能研究斜率如何改變。</p><p>請記住，隱函數微分不是一條新的獨立法則，而是把已學過的 Chain Rule、Product Rule、Quotient Rule 用在隱式關係上。真正的關鍵只有一個：<b>每次對 x 微分時，都要記得 y 會隨 x 改變。</b></p><M tex="\frac{d}{dx}(y^n)=ny^{n-1}y'"/>
+<p>若式子含有乘積或複合函數，搭配 Product Rule 和 Chain Rule；求二階導數時，再次微分並代回一階導數。</p>
+<div className="s31-subsection"><div className="s31-subheading"><span>01</span><h3>解題流程</h3></div><div className="s31-review"><div className="s31-proof"><h4>Step 1｜確認關係式與題目目標</h4><p>先判斷要求 y′、切線、水平切線，還是 y′′。</p></div><div className="s31-proof"><h4>Step 2｜兩邊同時對 x 微分</h4><p>含 y 的項目乘上 y′；乘積項目要使用 Product Rule。</p></div><div className="s31-proof"><h4>Step 3｜整理並解出 y′</h4><p>把所有 y′ 項目集中、提出共同因子，再解出導數。</p></div><div className="s31-proof"><h4>Step 4｜代入條件並檢查</h4><p>切線題代入指定點；水平切線令 y′=0，再代回原式找點，並檢查分母。</p></div><div className="s31-proof"><h4>Step 5｜求二階導數</h4><p>對 y′ 再微分，仍把 y 當作 x 的函數，最後利用原方程式化簡。</p></div></div></div>
+<h3>常見錯誤</h3><ul><li>把 y 當成常數，錯把 (y²)′ 寫成 0，而不是 <M display={false} tex="2yy'"/>。</li><li>對 xy 微分時漏掉一項；正確結果是 <M display={false} tex="y+xy'"/>。</li><li>找水平切線只令分子為 0，卻沒有檢查分母。</li><li>求二階導數時忘記對 y 的函數部分使用 Chain Rule。</li></ul>
+</section></div>}
+export default Section35;
 
-.s31{display:flex;flex-direction:column;gap:28px}.s31-part{border:1px solid var(--line);border-radius:16px;padding:26px;background:#fff}.s31-head{display:flex;align-items:center;gap:14px;margin-bottom:14px}.s31-square{width:36px;height:36px;flex:none;display:grid;place-items:center;border-radius:9px;background:#4975d0;color:#fff;font:600 14px var(--mono)}.s31-head h2{margin:0;color:#344660;font:600 18px 'Noto Sans TC',sans-serif}.s31-head small{display:block;margin-top:4px;color:#8795aa;font-size:11px}.s31-part>p{font-size:12px;line-height:2;color:#73829a}.s31-callout{display:flex;flex-direction:column;gap:9px;margin:18px 0;padding:19px 22px;border:1px solid #dce6f7;border-left:4px solid #4975d0;border-radius:12px;background:#f3f6fd}.s31-callout small{font:9px var(--mono);letter-spacing:.1em;color:#8198c5}.s31-callout strong{font:600 17px 'Noto Sans TC',sans-serif;color:#4168b4}.s31-figure{margin:18px 0;padding:14px 18px;border:1px solid var(--line);border-radius:13px;background:#fbfcff}.s31-figure svg{display:block;width:min(100%,560px);height:auto;max-height:none;margin:0 auto;overflow:visible}.s31-figure>small{display:block;text-align:center;font-size:10px;color:#8a97aa}.s31-example{margin:14px 0;padding:17px 19px;border:1px solid #e5eaf3;border-radius:12px;background:#fff}.s31-example b{font-size:12px;color:#4975d0}.s31-example p{margin:9px 0 0;font-size:12px;line-height:1.9;color:#65758e}.s31-note{font-size:10px;color:#9aa6b8}@media(max-width:560px){.s31-part{padding:18px}.s31-head h2{font-size:15px}.s31-callout strong{font-size:14px}}
-
-/* Section 3.1: textbook-paced reading and expandable worked examples */
-.s31{gap:34px}.s31-part{padding:28px 30px;border:1px solid var(--line);border-radius:15px;background:#fff}
-.s31-part>p{font-size:13px;line-height:2.05;color:#65758e;margin:16px 0}
-.s31-part h3{font:600 14px 'Noto Sans TC',sans-serif;color:#405d91;margin:25px 0 10px}
-.tex-display{display:block;overflow-x:auto;padding:8px 0;margin:14px 0;color:#304a78;font-size:1.02em}
-.tex-inline{display:inline-block;color:#304a78;vertical-align:middle}
-.s31-formula-list{display:grid;gap:4px;margin:15px 0;padding:12px 20px;border:1px solid #e4eaf4;border-radius:10px;background:#fbfcff}
-.s31-proof{margin:20px 0;padding:17px 20px;border-left:3px solid #91a9da;background:#f7f9fd;border-radius:0 10px 10px 0}
-.s31-proof h4{margin:0 0 10px;font:600 12px 'Noto Sans TC',sans-serif;color:#5575b3}
-.s31-proof p{font-size:12px;line-height:1.95;color:#687994}
-.s31-example{margin:18px 0;padding:19px 20px;border:1px solid #e2e8f2;border-radius:12px;background:#fff}
-.s31-example-title{font:600 12px 'Noto Sans TC',sans-serif;color:#4975d0;margin-bottom:12px}
-.s31-question{font-size:13px;line-height:1.9;color:#344660}
-.s31-reveal{margin-top:12px;border-top:1px solid #edf0f6}
-.s31-reveal>button{width:100%;display:flex;justify-content:space-between;align-items:center;padding:12px 0 2px;border:0;background:none;text-align:left;font-size:11px;color:#607baF}
-.s31-reveal>button span{font-size:17px;color:#4975d0}
-.s31-reveal-body{padding:7px 0 2px;font-size:12px;line-height:1.9;color:#687994}
-.s31-reveal-body p{margin:8px 0}
-.s31-part>.s31-figure{margin:20px 0}
-@media(max-width:560px){.s31-part{padding:19px 16px}.tex-display{font-size:.88em}.s31-example{padding:15px}}
-
-/* Reading-first lesson layout: use nearly the full viewport and improve legibility */
-.page-wrap{width:calc(100% - 100px);max-width:none;margin-inline:auto;padding:58px 0 84px}
-.lesson-wrap{width:calc(100% - 100px);max-width:none}
-.lesson{width:100%;padding:48px 54px}
-.lesson h1{font-size:36px}
-.lesson-desc{font-size:16px;line-height:2}
-.s31{gap:30px}
-.s31-part{padding:34px 38px}
-.s31-part>p{font-size:16px;line-height:2.15;color:#53647e}
-.s31-head h2{font-size:23px}
-.s31-head small{font-size:14px}
-.s31-part h3{font-size:18px}
-.tex-display{font-size:1.22em;margin:20px 0;padding:12px 0}
-.tex-inline{font-size:1.08em}
-.s31-proof{padding:23px 27px;margin:24px 0}
-.s31-proof h4{font-size:16px}
-.s31-proof p{font-size:15px;line-height:2.05}
-.s31-example{padding:24px 26px;margin:22px 0}
-.s31-example-title{font-size:15px}
-.s31-question{font-size:16px;line-height:2}
-.s31-example p,.s31-reveal-body{font-size:15px;line-height:2}
-.s31-reveal>button{font-size:14px;padding:15px 0 4px}
-.s31-figure>small{font-size:13px}
-@media(max-width:700px){
- .page-wrap,.lesson-wrap{width:calc(100% - 32px);padding:38px 0 60px}
- .lesson{padding:28px 20px}
- .s31-part{padding:22px 18px}
- .s31-part>p{font-size:15px}
- .tex-display{font-size:1em}
- .s31-question{font-size:15px}
-}
-
-/* Compact formula groups and robust KaTeX layout */
-.s31-formula-list{gap:2px;padding:9px 18px;margin:12px 0}
-.s31-formula-list .tex-display{margin:2px 0;padding:3px 0;min-height:0}
-.s31 .tex-display{max-width:100%;overflow-x:auto;overflow-y:hidden}
-.s31 .tex-inline{white-space:nowrap;max-width:100%;}
-.s31-figure svg{overflow:visible}
-
-/* Mathematical plotting engine and consistent KaTeX output */
-.s31-figure svg{display:block;width:100%;height:auto;max-height:300px;overflow:hidden}
-.s31-figure svg text{font-family:'DM Mono',monospace}
-.s31 .katex{font-size:1.06em}
-.s31 .katex-display{margin:.55em 0;overflow-x:auto;overflow-y:hidden;padding:.12em 0 .28em}
-.s31 .tex-inline{display:inline-block;max-width:100%;vertical-align:baseline}
-.s31 .tex-display{display:block;max-width:100%;overflow-x:auto;overflow-y:hidden}
-.s31 .s31-proof .tex-display,.s31 .s31-example .tex-display{margin:10px 0;padding:5px 0}
-.s31 .s31-formula-list .tex-display{margin:1px 0;padding:2px 0}
-.s31 .s31-figure{padding:12px 16px}
-
-.s31-subsection{margin:30px 0 0;padding:22px 24px;border:1px solid var(--line);border-radius:13px;background:#fff}.s31-subheading{display:flex;align-items:center;gap:12px;margin:0 0 16px}.s31-subheading>span{display:grid;place-items:center;flex:0 0 34px;height:34px;border-radius:9px;background:#4975d0;color:#fff;font-size:12px;font-weight:700}.s31-subheading h3{margin:0;font:600 16px 'Noto Sans TC',sans-serif;color:#354761}.s31-subsection>.s31-review{margin:0}.s31-subsection>.s31-example{margin:12px 0}
-
-/* Keep the tangent-normal teaching graph large and readable without distorting its equal-unit geometry. */
-.s31-figure svg{display:block;width:min(100%,900px);height:auto;max-height:none;margin:0 auto;overflow:visible}
-
-/* Authored Practice Problems: clear difficulty labels and separately expandable hints, answers and solutions. */
-.s31-practice-problem{background:#fff}.s31-practice-meta{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}.s31-practice-meta>b{font-size:15px;color:#354761}.s31-practice-meta>span{display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;background:#edf2fb;color:#4975d0;font-size:12px;font-weight:700}.s31-practice-problem .s31-reveal{margin-top:8px}.s31-practice-problem .s31-answer{font-weight:600}.s31-practice-problem .s31-question p{margin:5px 0}
-
-/* JSON-driven Practice Problems: one switchable hint panel and no worked-solution section. */
-.s31-hint-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 14px}.s31-hint-tabs button{border:1px solid #d7dfed;border-radius:8px;background:#fff;color:#617895;padding:7px 13px;font:600 13px inherit;cursor:pointer}.s31-hint-tabs button.active{border-color:#4975d0;background:#edf3ff;color:#3566bd}.s31-hint-content{padding:12px 14px;border-radius:10px;background:#f6f8fc;color:#43536b}.s31-hint-content p,.s31-practice-text p{margin:6px 0}.s31-practice-text .tex-display{margin:12px 0}.s31-data-error{color:#b42318}.s31-data-loading{color:#718096}
-
-/* Section 3.2: preserve the Section 3.1 visual system. */
-.s32 .s31-head h2{letter-spacing:0}.s32 .s31-part>p{line-height:2.1}.s32 .s31-part>ul{font-size:15px;line-height:2.05;color:#53647e;padding-left:1.35em}.s32-figure{margin:22px 0;padding:16px 18px;border:1px solid var(--line);border-radius:13px;background:#fbfcff}.s32-figure svg{display:block;width:min(100%,760px);height:auto;margin:0 auto}.s32-figure small{display:block;margin-top:9px;text-align:center;font-size:13px;line-height:1.8;color:#8290a6}.s32 .s31-example{margin:22px 0}.s32 .s31-callout{margin:22px 0}.s32 .s31-callout .tex-display{margin:5px 0}.s32 .s31-proof{margin:24px 0}
-@media(max-width:700px){.s32-figure{padding:10px 8px}.s32-figure small{font-size:11px}.s32 .s31-part>ul{font-size:14px}}
-
-/* Section 3.3: give displayed equations more breathing room inside proof panels. */
-.s33 .s31-proof{margin:30px 0;padding:30px 30px}
-.s33 .s31-proof .tex-display{margin:22px 0;padding:14px 0}
-.s33 .s31-proof p{margin:16px 0;line-height:2.15}
-.s33 .s31-example .tex-display{margin:18px 0;padding:12px 0}
-.s33-limit-figure{padding:18px 22px}
-.s33-limit-figure svg{width:min(100%,760px);max-height:none}
-.s33-example-figure{margin:18px 0;padding:12px 18px}
-.s33-example-figure svg{width:min(100%,680px);max-height:none}
-
-.s31-practice-image img{display:block;width:min(100%,520px);height:auto;max-height:none;object-fit:contain;margin:0 auto;border-radius:8px}
-
-/* Section 3.5: textbook implicit-curve figures in a responsive three-column row. */
-.s35-uploaded-figures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:22px 0;align-items:start}
-.s35-uploaded-figures figure{min-width:0;margin:0;padding:12px 10px;border:1px solid var(--line);border-radius:12px;background:#fff}
-.s35-uploaded-figures img{display:block;width:100%;height:auto;object-fit:contain}
-.s35-uploaded-figures figcaption{margin-top:10px;color:#53647e;font-size:13px;line-height:1.75;text-align:center;overflow-wrap:anywhere}
-.s35-uploaded-figures figcaption b{display:block;margin-bottom:5px;color:#344660;font-size:14px}
-.s35-uploaded-figures .tex-display{margin:4px 0;font-size:.9em}
-.s35-folium-plot{display:block;width:min(100%,680px);height:auto;margin:0 auto}
-@media(max-width:700px){.s35-uploaded-figures{grid-template-columns:1fr;gap:12px}.s35-uploaded-figures figure{max-width:460px;width:100%;margin:0 auto}.s35-uploaded-figures figcaption{font-size:12px}}
-
-/* Section 3.5 teaching transitions and explanatory figure captions. */
-.s35-figure-transition{margin:24px 0;padding:20px 24px;border-left:4px solid #4975d0;border-radius:0 12px 12px 0;background:#f4f7fd}
-.s35-figure-transition h3{margin:0 0 10px;color:#405d91;font:600 17px 'Noto Sans TC',sans-serif}
-.s35-figure-transition p,.s35-figure-reading{font-size:15px;line-height:2.05;color:#53647e}
-.s35-figure-reading{margin:20px 0;padding:18px 22px;border:1px solid #dce6f7;border-radius:12px;background:#f8faff}
-.s35-uploaded-figures figcaption p{margin:10px 0 0;text-align:left;font-size:13px;line-height:1.9;color:#65758e}
-@media(max-width:700px){.s35-figure-transition{padding:16px}.s35-figure-transition p,.s35-figure-reading{font-size:14px}.s35-uploaded-figures figcaption p{font-size:12px}}
-
-/* Keep the Fat Circle illustration inside its figure card. */
-.s35-fat-circle svg{display:block;width:min(100%,680px);height:auto;max-height:460px;margin:0 auto;overflow:hidden}
-.s35-fat-circle{overflow:hidden}
+.s35-fat-legend{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin:8px 0 12px;color:#65758e;font-size:13px}
+.s35-fat-legend span{display:inline-flex;align-items:center;gap:7px}
+.s35-fat-legend i{display:inline-block;width:25px;height:0;border-top:3px solid #4975d0}
+.s35-fat-legend .s35-legend-circle{border-top:2px dashed #e39a45}
+@media(max-width:560px){.s35-fat-legend{gap:10px;font-size:12px}}
