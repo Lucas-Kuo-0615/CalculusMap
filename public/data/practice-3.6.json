@@ -5,12 +5,12 @@
       "id": "3.6.01",
       "type": "mock-question",
       "difficulty": "hard",
-      "question": "Differentiate $f(x)=\\\\sin^{-1}(2x)+\\\\ln(1+x^2)$。請寫出完整步驟，並註明導數公式與 Chain Rule 的使用位置。",
+      "question": "Differentiate $f(x)=\\sin^{-1}(2x)+\\ln(1+x^2)$。請寫出完整步驟，並註明導數公式與 Chain Rule 的使用位置。",
       "hints": [
         "這是兩個函數相加，因此可以分別微分再相加。第一項使用反正弦函數的導數公式，第二項使用自然對數的 Chain Rule。",
-        "對第一項，令 $u=2x$，使用 $\\\\frac{d}{dx}\\\\sin^{-1}u=\\\\frac{u'}{\\\\sqrt{1-u^2}}$。對第二項，令 $v=1+x^2$，使用 $\\\\frac{d}{dx}\\\\ln v=\\\\frac{v'}v$。"
+        "對第一項，令 $u=2x$，使用 $\\frac{d}{dx}\\sin^{-1}u=\\frac{u'}{\\sqrt{1-u^2}}$。對第二項，令 $v=1+x^2$，使用 $\\frac{d}{dx}\\ln v=\\frac{v'}v$。"
       ],
-      "answer": "先利用 Sum Rule，分別微分兩項：\\n\\n$$f'(x)=\\\\frac{d}{dx}\\\\sin^{-1}(2x)+\\\\frac{d}{dx}\\\\ln(1+x^2).$$\\n\\n第一項使用反正弦函數導數公式，並乘上內層導數 $2$：\\n\\n$$\\\\frac{d}{dx}\\\\sin^{-1}(2x)=\\\\frac{2}{\\\\sqrt{1-(2x)^2}}=\\\\frac{2}{\\\\sqrt{1-4x^2}}.$$\\n\\n第二項使用自然對數的 Chain Rule，內層 $1+x^2$ 的導數是 $2x$：\\n\\n$$\\\\frac{d}{dx}\\\\ln(1+x^2)=\\\\frac{2x}{1+x^2}.$$\\n\\n合併兩項：\\n\\n$$\\\\boxed{f'(x)=\\\\frac{2}{\\\\sqrt{1-4x^2}}+\\\\frac{2x}{1+x^2}}.$$\\n\\n原函數中反正弦的輸入必須滿足 $-1\\\\leq2x\\\\leq1$，因此函數定義域為 $-\\\\frac12\\\\leq x\\\\leq\\\\frac12$；在端點處導數公式的分母為 0，所以此導數公式適用於 $-\\\\frac12<x<\\\\frac12$。"
+      "answer": "先利用 Sum Rule，分別微分兩項：\\n\\n$$f'(x)=\\frac{d}{dx}\\sin^{-1}(2x)+\\frac{d}{dx}\\ln(1+x^2).$$\\n\\n第一項使用反正弦函數導數公式，並乘上內層導數 $2$：\\n\\n$$\\frac{d}{dx}\\sin^{-1}(2x)=\\frac{2}{\\sqrt{1-(2x)^2}}=\\frac{2}{\\sqrt{1-4x^2}}.$$\\n\\n第二項使用自然對數的 Chain Rule，內層 $1+x^2$ 的導數是 $2x$：\\n\\n$$\\frac{d}{dx}\\ln(1+x^2)=\\frac{2x}{1+x^2}.$$\\n\\n合併兩項：\\n\\n$$\\boxed{f'(x)=\\frac{2}{\\sqrt{1-4x^2}}+\\frac{2x}{1+x^2}}.$$\\n\\n原函數中反正弦的輸入必須滿足 $-1\\leq2x\\leq1$，因此函數定義域為 $-\\frac12\\leq x\\leq\\frac12$；在端點處導數公式的分母為 0，所以此導數公式適用於 $-\\frac12<x<\\frac12$。"
     }
   ]
 }
