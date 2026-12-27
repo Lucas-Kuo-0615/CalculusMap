@@ -1,96 +1,197 @@
 {
   "section": "3.5",
-  "title": "Practice Problems",
   "problems": [
     {
       "id": "3.5.01",
-      "type": "derivative",
-      "difficulty": "easy",
-      "question": "對隱函數 $x^2+xy+y^2=7$，求導數 $y'$。",
+      "type": "implicit-differentiation",
+      "difficulty": "medium",
+      "question": "已知 $\\sqrt{x}+\\sqrt{y}=1$。\n(a) 使用隱函數微分法 (Implicit Differentiation) 求 $y'$。\n(b) 將方程式明確解出 $y$，再對其微分，求出以 $x$ 表示的 $y'$。\n(c) 確認 (a) 與 (b) 的答案一致。",
       "hints": [
-        "將等式兩邊同時對 $x$ 微分。注意 $xy$ 要使用 Product Rule，而 $y^2$ 要使用 Chain Rule。",
-        "整理時，把所有含有 $y'$ 的項目移到同一側，再提出共同因子。"
+        "(a) 對等式兩邊微分，注意 $\\sqrt{y}$ 的微分需要使用 Chain Rule。",
+        "(b) 先將 $\\sqrt{y}$ 單獨留在等式一側，再平方。",
+        "(c) 利用原方程式將 (a) 的答案改寫成只含 $x$ 的形式。"
       ],
-      "answer": "$$2x+(xy)'+2yy'=0$$\n\n使用 Product Rule，$(xy)'=y+xy'$：\n\n$$2x+y+xy'+2yy'=0$$\n\n整理並解出 $y'$：\n\n$$\boxed{y'=-\\frac{2x+y}{x+2y}}$$"
+      "answer": "(a) $y'=-\\frac{\\sqrt{y}}{\\sqrt{x}}$\n\n(b) $y'=1-\\frac{1}{\\sqrt{x}}$\n\n(c) 兩者一致，因為 $\\sqrt{y}=1-\\sqrt{x}$。"
     },
     {
       "id": "3.5.02",
-      "type": "derivative",
+      "type": "implicit-differentiation",
       "difficulty": "medium",
-      "question": "對 Folium of Descartes $x^3+y^3=6xy$，求導數 $y'$。",
+      "question": "使用隱函數微分法 (Implicit Differentiation) 求 $\\frac{dy}{dx}$：\n\n$2x^2+xy-y^2=2$",
       "hints": [
-        "對 $x^3$、$y^3$ 分別使用 Power Rule 與 Chain Rule；右側的 $xy$ 使用 Product Rule。",
-        "先將含有 $y'$ 的項目集中，再提出 $y'$。"
+        "對等式兩邊分別對 $x$ 微分。",
+        "將所有含有 $y'$ 的項移至等式同一側。"
       ],
-      "answer": "兩邊同時對 $x$ 微分：\n\n$$3x^2+3y^2y'=6(y+xy')$$\n\n將含有 $y'$ 的項目移到左側：\n\n$$3y^2y'-6xy'=6y-3x^2$$\n\n提出共同因子並解出導數：\n\n$$3(y^2-2x)y'=3(2y-x^2)$$\n\n$$\\boxed{y'=\\frac{2y-x^2}{y^2-2x}}$$"
+      "answer": "$\\frac{dy}{dx}=-\\frac{4x+y}{x-2y}$"
     },
     {
       "id": "3.5.03",
-      "type": "tangent",
+      "type": "implicit-differentiation",
       "difficulty": "medium",
-      "question": "曲線 $x^2+4y^2=20$ 通過點 $(2,2)$。求曲線在該點的切線方程式。",
+      "question": "使用隱函數微分法 (Implicit Differentiation) 求 $\\frac{dy}{dx}$：\n\n$\\frac{x^2}{x+y}=y^2+1$",
       "hints": [
-        "先對原方程式兩邊微分，求出 $y'$ 的一般公式。",
-        "將 $(2,2)$ 代入導數公式得到斜率，再使用點斜式。"
+        "先將方程式兩邊乘以 $x+y$，消除分母。",
+        "對等式兩邊微分時，注意使用 Product Rule。"
       ],
-      "answer": "兩邊微分：\n\n$$2x+8yy'=0$$\n\n因此：\n\n$$y'=-\\frac{x}{4y}$$\n\n在 $(2,2)$ 的斜率為 $m=-\\frac{2}{8}=-\\frac14$。使用點斜式：\n\n$$y-2=-\\frac14(x-2)$$\n\n所以切線方程式為：\n\n$$\\boxed{x+4y=10}$$"
+      "answer": "$\\frac{dy}{dx}=\\frac{2x-y^2-1}{2y(x+y)+y^2+1}$"
     },
     {
       "id": "3.5.04",
-      "type": "horizontal-tangent",
-      "difficulty": "hard",
-      "question": "找出曲線 $x^2+4y^2=20$ 上所有切線水平的點。",
+      "type": "implicit-differentiation",
+      "difficulty": "medium",
+      "question": "使用隱函數微分法 (Implicit Differentiation) 求 $\\frac{dy}{dx}$：\n\n$\\sin(x+y)=\\cos x+\\cos y$",
       "hints": [
-        "水平切線代表斜率 $y'=0$。先使用隱函數微分求出 $y'$。",
-        "令導數的分子為 0，再代回原方程式求出對應的 $y$。最後確認分母不為 0。"
+        "對等式兩邊微分時，注意 Chain Rule。",
+        "將所有含有 $y'$ 的項移至等式同一側。"
       ],
-      "answer": "對原方程式微分：\n\n$$2x+8yy'=0\\quad\\Longrightarrow\\quad y'=-\\frac{x}{4y}$$\n\n水平切線要求 $y'=0$，因此 $x=0$。代回原方程式：\n\n$$4y^2=20\\quad\\Longrightarrow\\quad y^2=5$$\n\n所以 $y=\\pm\\sqrt5$。兩點的 $y$ 都不為 0，導數公式在這些位置有定義。\n\n$$\\boxed{(0,\\sqrt5)\\text{ 與 }(0,-\\sqrt5)}$$"
+      "answer": "$\\frac{dy}{dx}=-\\frac{\\sin x+\\cos(x+y)}{\\cos(x+y)+\\sin y}$"
     },
     {
       "id": "3.5.05",
-      "type": "second-derivative",
-      "difficulty": "hard",
-      "question": "已知 $x^2+y^2=25$，利用隱函數微分求二階導數 $y''$。答案請以 $x$、$y$ 表示。",
+      "type": "implicit-differentiation",
+      "difficulty": "medium",
+      "question": "使用隱函數微分法 (Implicit Differentiation) 求 $\\frac{dy}{dx}$：\n\n$xy=\\sqrt{x^2+y^2}$",
       "hints": [
-        "先求出一階導數 $y'=-\\frac{x}{y}$。",
-        "對一階導數再次微分。把 $y$ 視為 $x$ 的函數，使用 Quotient Rule 或 Product Rule，並代入一階導數。",
-        "最後使用原方程式 $x^2+y^2=25$ 化簡。"
+        "對等式兩邊微分時，左側使用 Product Rule，右側使用 Chain Rule。",
+        "將所有含有 $y'$ 的項移至等式同一側。"
       ],
-      "answer": "先對原方程式微分：\n\n$$2x+2yy'=0\\quad\\Longrightarrow\\quad y'=-\\frac{x}{y}$$\n\n再對 $y'$ 微分：\n\n$$y''=-\\frac{y-xy'}{y^2}$$\n\n代入 $y'=-\\frac{x}{y}$：\n\n$$\\begin{aligned}y''&=-\\frac{y+x^2/y}{y^2}\\\\&=-\\frac{x^2+y^2}{y^3}\\\\&=-\\frac{25}{y^3}.\\end{aligned}$$\n\n因此：\n\n$$\\boxed{y''=-\\frac{25}{y^3}}$$"
+      "answer": "$\\frac{dy}{dx}=\\frac{\\frac{x}{\\sqrt{x^2+y^2}}-y}{x-\\frac{y}{\\sqrt{x^2+y^2}}}$"
     },
     {
       "id": "3.5.06",
-      "type": "chain-rule",
-      "difficulty": "hard",
-      "question": "對隱函數 $\\sin(x+y)=y$，求導數 $y'$。請將答案整理成只含 $x$、$y$ 的式子。",
+      "type": "implicit-differentiation",
+      "difficulty": "medium",
+      "question": "使用隱函數微分法 (Implicit Differentiation) 求 $\\frac{dy}{dx}$：\n\n$e^x\\sin y=x+y$",
       "hints": [
-        "左側是複合函數。對 $\\sin(x+y)$ 微分時，外層得到 $\\cos(x+y)$，並乘上內層 $x+y$ 的導數 $1+y'$。",
-        "將含有 $y'$ 的項目集中到等式同一側。"
+        "左側使用 Product Rule。",
+        "對 $\\sin y$ 微分時，注意 Chain Rule。"
       ],
-      "answer": "兩邊對 $x$ 微分：\n\n$$\\cos(x+y)(1+y')=y'$$\n\n展開並整理：\n\n$$\\cos(x+y)=y'[1-\\cos(x+y)]$$\n\n因此：\n\n$$\\boxed{y'=\\frac{\\cos(x+y)}{1-\\cos(x+y)}}$$"
+      "answer": "$\\frac{dy}{dx}=\\frac{1-e^x\\sin y}{e^x\\cos y-1}$"
     },
     {
       "id": "3.5.07",
-      "type": "derivative",
-      "difficulty": "medium",
-      "question": "對隱函數 $x^2y+y^3=10$，求導數 $y'$。",
+      "type": "implicit-differentiation",
+      "difficulty": "hard",
+      "question": "使用隱函數微分法 (Implicit Differentiation) 求 $\\frac{dy}{dx}$：\n\n$e^{x/y}=\\sin(xy)$",
       "hints": [
-        "第一項 $x^2y$ 是兩個函數的乘積，使用 Product Rule。",
-        "第二項 $y^3$ 使用 Chain Rule。整理時，將含有 $y'$ 的項目提出。"
+        "對等式兩邊微分時，指數函數使用 Chain Rule。",
+        "對指數 $\\frac{x}{y}$ 微分時，使用 Quotient Rule。",
+        "對 $\\sin(xy)$ 微分時，使用 Chain Rule。"
       ],
-      "answer": "兩邊微分：\n\n$$2xy+x^2y'+3y^2y'=0$$\n\n將含有 $y'$ 的項目集中並提出：\n\n$$y'(x^2+3y^2)=-2xy$$\n\n所以：\n\n$$\\boxed{y'=-\\frac{2xy}{x^2+3y^2}}$$"
+      "answer": "$\\frac{dy}{dx}=\\frac{y\\left(e^{x/y}-y^2\\cos(xy)\\right)}{x\\left(e^{x/y}+y^2\\cos(xy)\\right)}$"
     },
     {
       "id": "3.5.08",
-      "type": "second-derivative",
-      "difficulty": "hard",
-      "question": "已知 Fat Circle $x^4+y^4=16$，求二階導數 $y''$。",
+      "type": "implicit-differentiation",
+      "difficulty": "medium",
+      "question": "若函數 $g(x)$ 滿足 $g(x)+x\\sin(g(x))=x^2$，求 $g'(0)$。",
       "hints": [
-        "先對原方程式微分，求出 $y'=-\\frac{x^3}{y^3}$。",
-        "對一階導數再次微分。微分 $y^3$ 時要使用 Chain Rule，因此會出現 $y'$。",
-        "最後代入一階導數，並使用 $x^4+y^4=16$ 化簡。"
+        "先對等式兩邊微分，注意 $\\sin(g(x))$ 需要使用 Chain Rule。",
+        "將 $x=0$ 代入原方程式，先求出 $g(0)$。"
       ],
-      "answer": "先求一階導數：\n\n$$4x^3+4y^3y'=0\\quad\\Longrightarrow\\quad y'=-\\frac{x^3}{y^3}$$\n\n再次微分：\n\n$$y''=-\\frac{3x^2y^3-3x^3y^2y'}{y^6}$$\n\n代入 $y'=-\\frac{x^3}{y^3}$ 並整理：\n\n$$y''=-\\frac{3x^2(y^4+x^4)}{y^7}$$\n\n由原方程式 $x^4+y^4=16$，得到：\n\n$$\\boxed{y''=-\\frac{48x^2}{y^7}}$$"
+      "answer": "$g'(0)=0$"
+    },
+    {
+      "id": "3.5.09",
+      "type": "tangent-line",
+      "difficulty": "medium",
+      "question": "求曲線 $\\tan(x+y)+\\sec(x-y)=2$ 在點 $\\left(\\frac{\\pi}{8},\\frac{\\pi}{8}\\right)$ 的切線方程式 (Equation of Tangent Line)。",
+      "hints": [
+        "使用隱函數微分法求出 $y'$。",
+        "將指定點代入導數，求出切線斜率。",
+        "使用點斜式 (Point-Slope Form) 寫出切線方程式。"
+      ],
+      "answer": "$x+y=\\frac{\\pi}{4}$"
+    },
+    {
+      "id": "3.5.10",
+      "type": "normal-line",
+      "difficulty": "medium",
+      "question": "求曲線 $x^{2/3}+y^{2/3}=4$ (星形線，Astroid) 在點 $(-3\\sqrt{3},1)$ 的法線方程式 (Equation of Normal Line)。",
+      "image": "/images/Practice-3.5.10.jpeg",
+      "hints": [
+        "使用隱函數微分法求出切線斜率。",
+        "法線斜率 (Normal Slope) 為切線斜率的負倒數。",
+        "使用點斜式寫出法線方程式。"
+      ],
+      "answer": "$y-1=-\\sqrt{3}(x+3\\sqrt{3})$"
+    },
+    {
+      "id": "3.5.11",
+      "type": "tangent-line",
+      "difficulty": "hard",
+      "question": "求曲線 $2(x^2+y^2)^2=25(x^2-y^2)$ (雙紐線，Lemniscate) 在點 $(3,1)$ 的切線方程式 (Equation of Tangent Line)。",
+      "image": "/images/Practice-3.5.11.jpeg",
+      "hints": [
+        "使用隱函數微分法求出 $y'$。",
+        "將點 $(3,1)$ 代入導數，求出切線斜率。",
+        "使用點斜式寫出切線方程式。"
+      ],
+      "answer": "$y-1=-\\frac{9}{13}(x-3)$"
+    },
+    {
+      "id": "3.5.12",
+      "type": "application",
+      "difficulty": "hard",
+      "question": "求 Practice 3.5.11 中的雙紐線 (Lemniscate) 上，所有切線為水平線 (Horizontal Tangent) 的點。",
+      "hints": [
+        "水平切線的條件是 $y'=0$。",
+        "利用 Practice 3.5.11 求出的導數，令分子等於零。",
+        "將得到的條件與原方程式聯立求解，並確認分母不為零。"
+      ],
+      "answer": "$\\left(\\frac{5\\sqrt{3}}{4},\\frac{5}{4}\\right),\\quad \\left(\\frac{5\\sqrt{3}}{4},-\\frac{5}{4}\\right),\\quad \\left(-\\frac{5\\sqrt{3}}{4},\\frac{5}{4}\\right),\\quad \\left(-\\frac{5\\sqrt{3}}{4},-\\frac{5}{4}\\right)$"
+    },
+    {
+      "id": "3.5.13",
+      "type": "implicit-differentiation",
+      "difficulty": "hard",
+      "question": "求下列方程式的二階導數 (Second Derivative) $y''$，並將答案化簡：\n\n$x^2+xy+y^2=3$",
+      "hints": [
+        "先使用隱函數微分法求出 $y'$。",
+        "再對第一次微分所得的方程式微分一次，求出 $y''$。",
+        "將 $y'$ 代入並利用原方程式化簡答案。"
+      ],
+      "answer": "$y''=-\\frac{18}{(x+2y)^3}$"
+    },
+    {
+      "id": "3.5.14",
+      "type": "proof",
+      "difficulty": "hard",
+      "question": "如果兩條曲線在每一個交點的切線都互相垂直 (Perpendicular)，則稱這兩條曲線為正交曲線 (Orthogonal Curves)。\n\n證明以下兩族曲線：\n\n$x^2+y^2=r^2$\n\n以及\n\n$ax+by=0$\n\n彼此為正交軌跡 (Orthogonal Trajectories)。也就是說，第一族中的每一條曲線，都與第二族中的每一條曲線互相正交。",
+      "hints": [
+        "分別對兩族曲線使用隱函數微分法，求出各自的切線斜率。",
+        "在兩條曲線的交點，利用 $ax+by=0$ 化簡兩個切線斜率的乘積。",
+        "若兩條切線的斜率乘積為 $-1$，則兩條切線互相垂直。"
+      ],
+      "answer": "對第一族曲線 $x^2+y^2=r^2$ 使用隱函數微分法：\n\n$2x+2yy'=0$\n\n因此，第一族曲線的切線斜率為：\n\n$m_1=y'=-\\frac{x}{y}$\n\n接著對第二族曲線 $ax+by=0$ 微分：\n\n$a+by'=0$\n\n因此，第二族曲線的切線斜率為：\n\n$m_2=y'=-\\frac{a}{b}$\n\n在兩條曲線的交點，由 $ax+by=0$ 可得：\n\n$ax=-by$\n\n因此，兩條切線的斜率乘積為：\n\n$m_1m_2=\\left(-\\frac{x}{y}\\right)\\left(-\\frac{a}{b}\\right)=\\frac{ax}{by}=-1$\n\n由於兩條切線的斜率乘積為 $-1$，因此兩條切線互相垂直。\n\n故兩族曲線互為正交軌跡 (Orthogonal Trajectories)。"
+    },
+    {
+      "id": "3.5.15",
+      "type": "related-rates",
+      "difficulty": "hard",
+      "question": "氣體的 van der Waals 方程式 (Van der Waals Equation) 為：\n\n$\\left(P+\\frac{n^2a}{V^2}\\right)(V-nb)=nRT$\n\n其中 $P$ 是氣體的壓力 (Pressure)，$V$ 是氣體的體積 (Volume)，$T$ 是氣體的溫度 (Temperature)，$R$ 是通用氣體常數 (Universal Gas Constant)，而 $a$ 和 $b$ 是與特定氣體有關的正數常數。\n\n(a) 假設溫度 $T$ 保持不變，使用隱函數微分法 (Implicit Differentiation) 求出 $\\frac{dV}{dP}$。\n\n(b) 求 1 mole 二氧化碳 (CO$_2$) 在體積 $V=10\\text{ L}$、壓力 $P=2.5\\text{ atm}$ 時，體積對壓力的變化率。\n\n已知：\n\n$a=3.592\\text{ L}^2\\cdot\\text{atm}/\\text{mole}^2$\n\n$b=0.04267\\text{ L}/\\text{mole}$",
+      "hints": [
+        "(a) 將 $V$ 視為 $P$ 的函數，對方程式兩邊同時對 $P$ 微分，並將 $T$ 視為常數。",
+        "(a) 使用 Product Rule，且對含有 $V$ 的項目使用 Chain Rule。",
+        "(b) 將題目提供的數值代入 (a) 的結果，注意保留單位。"
+      ],
+      "answer": "(a) $\\displaystyle \\frac{dV}{dP}=-\\frac{V-nb}{P-\\frac{n^2a}{V^2}+\\frac{2n^3ab}{V^3}}$\n\n(b) $\\displaystyle \\frac{dV}{dP}\\approx -4.0405\\text{ L/atm}$"
+    },
+    {
+      "id": "3.5.16",
+      "type": "application",
+      "difficulty": "hard",
+      "question": "一盞燈位於 $y$ 軸右方 3 個單位的位置。橢圓區域 $x^2+4y^2=5$ 形成了一個影子。已知影子的一條邊界通過點 $(-5,0)$，且與橢圓相切。求 (a) 這盞燈離 $x$ 軸的距離 (b) 另一條從燈出發、與橢圓相切的影子邊界，其在橢圓上的切點 (Point of Tangency)。",
+      "image": "/images/Practice-3.5.16.jpeg",
+      "hints": [
+        "設直線的斜率為 $m$ ，寫出通過 $(-5,0)$ 的切線方程式",
+        "將切線方程式與橢圓方程式解聯立方程式",
+        "利用切線與橢圓只有一個交點的條件，令二次方程式的判別式 (Discriminant) 等於0。",
+        "找出燈的座標點後，對橢圓進行隱函數微分找出切線斜率",
+        "使用導函數假設切線斜率，寫出另一條切線方程式。",
+        "將切線方程式與橢圓方程式聯立，求出交點座標。"
+      ],
+      "answer": "(a) $(3, 2)$ (b) $\\left(\\frac{11}{5},-\\frac{1}{5}\\right)$"
     }
   ]
 }
