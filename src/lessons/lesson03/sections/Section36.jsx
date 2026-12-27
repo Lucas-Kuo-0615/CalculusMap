@@ -37,7 +37,7 @@ function Section36(){return <div className="s31 s32 s34 s35 s36">
 <p>絕對值讓函數在正、負兩側都有定義，但 x 不能等於 0。分兩種情況處理：</p><M tex="\ln|x|=\begin{cases}\ln x,&x>0,\\\ln(-x),&x<0.\end{cases}"/>
 <p>當 <M display={false} tex="x>0"/>，直接微分得到 <M display={false} tex="1/x"/>。當 <M display={false} tex="x<0"/>，使用 Chain Rule 微分 <M display={false} tex="\ln(-x)"/>：</p><M tex="\frac{d}{dx}\ln(-x)=\frac1{-x}\cdot(-1)=\frac1x."/>
 <p>兩側得到同一個公式，因此：</p><M tex="\boxed{\frac{d}{dx}\ln|x|=\frac1x},\qquad x\neq0."/>
-<p>圖形也能檢查這個結果：當 x 靠近 0 時，<M display={false} tex="\ln|x|"/> 的曲線越來越陡，導數的絕對值也越來越大。</p><FigureLogAbs/>
+<p>圖形也能檢查這個結果：當 x 靠近 0 時，<M display={false} tex="\ln|x|"/> 的曲線越來越陡，導數的絕對值也越來越大。</p><FigureLogAbs/></Example36>
 </section>
 <section className="s31-part"><div className="s31-head"><span className="s31-square">2</span><div><h2>Logarithmic Differentiation</h2><small>對數微分法</small></div></div>
 <p>前面我們利用對數函數求導數；現在反過來，利用對數把複雜的函數整理成容易微分的形式。當函數包含多個因式相乘、相除，或變數同時出現在底數與指數時，直接套用 Product Rule、Quotient Rule 會非常冗長。取自然對數後，乘法會變成加法，除法會變成減法，冪次則可以移到前面，計算通常簡單許多。</p>
@@ -55,7 +55,7 @@ function Section36(){return <div className="s31 s32 s34 s35 s36">
 <p>先取自然對數，利用 <M display={false} tex="\ln(a^b)=b\ln a"/>：</p><M tex="\ln y=\sqrt{x}\ln x."/>
 <p>兩邊微分。左邊為 <M display={false} tex="y'/y"/>；右邊是兩個函數相乘，因此使用 Product Rule：</p><M tex="\frac{y'}y=\frac{\ln x}{2\sqrt{x}}+\sqrt{x}\cdot\frac1x=\frac{\ln x+2}{2\sqrt{x}}."/>
 <p>乘回 y，得到：</p><M tex="\boxed{y'=x^{\sqrt{x}}\frac{\ln x+2}{2\sqrt{x}}},\qquad x>0."/>
-<p>也可以把原式改寫成 <M display={false} tex="e^{\sqrt{x}\ln x}"/> 再使用 Chain Rule；結果會相同。課本圖形比較原函數與導數，幫助我們看出斜率如何隨 x 改變。</p><UploadedFigurePower/>
+<p>也可以把原式改寫成 <M display={false} tex="e^{\sqrt{x}\ln x}"/> 再使用 Chain Rule；結果會相同。課本圖形比較原函數與導數，幫助我們看出斜率如何隨 x 改變。</p><UploadedFigurePower/></Example36>
 </section>
 <section className="s31-part"><div className="s31-head"><span className="s31-square">3</span><div><h2>Derivatives of Inverse Trigonometric Functions</h2><small>反三角函數的導數</small></div></div>
 <p>前面兩個部分使用對數函數處理複雜的微分。現在把同樣的 Implicit Differentiation 技巧用在反三角函數上。反三角函數的定義是：輸入一個數值，輸出角度；若先把角度關係改寫成一般三角函數方程式，就能對兩邊微分並解出導數。</p>
